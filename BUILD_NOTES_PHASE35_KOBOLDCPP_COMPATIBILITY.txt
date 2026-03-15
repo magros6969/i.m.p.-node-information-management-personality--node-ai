@@ -1,0 +1,35 @@
+I.M.P-Node Phase 35 — KoboldCpp Compatibility Build
+
+What changed
+- Added stdlib-only KoboldCpp OpenAI-compatible client:
+  systems/koboldcpp_client.py
+- Added LLM connector state under connector_settings.json
+- Added in-app KoboldCpp chat fallback for freeform prompts when enabled
+- Added chat commands:
+  /kobold status
+  /kobold test
+  /kobold models
+  /kobold on
+  /kobold off
+  /kobold url http://127.0.0.1:5001
+  /kobold model <model-id>
+- Preserved local command handling and local knowledge paths
+
+How to use
+1. Start KoboldCpp with a loaded model.
+2. Keep default base URL: http://127.0.0.1:5001
+3. In I.M.P-Node chat:
+   /kobold status
+   /kobold models
+   /kobold on
+4. Ask a normal freeform question.
+
+Notes
+- This integration targets KoboldCpp /v1/chat/completions only.
+- It avoids tool calling and null-valued fields for compatibility.
+- Local I.M.P-Node commands still resolve locally first.
+
+Quick smoke test
+- /kobold status returns Online or a connection failure reason
+- /kobold models returns available model ids if exposed by the server
+- Freeform chat returns a response tagged with [KoboldCpp | Net: ...]

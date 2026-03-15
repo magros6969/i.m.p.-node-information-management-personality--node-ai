@@ -1,0 +1,65 @@
+I.M.P-Node Phase 38 — Dialogue Repository + AI Repo Intelligence + Voice Guide
+
+MAIN NEW COMMANDS
+- /scan github <query>
+- /scan huggingface <query>
+- /scan all <query>
+- /repos list
+- /repos list github
+- /repos list huggingface
+- /repos show <name>
+- /repos learn <name>
+- /repos clear
+- /repo status
+- /repo cores
+- /repo core Scientist
+- /repo connect <local-path-or-git-url>
+- /repo reload
+
+DIALOGUE REPOSITORY
+Default local repository folder:
+core_dialogue_repository
+
+Each core now has:
+- manifest.json
+- voice_profile.json
+- actions.json
+- intents/*.json
+
+To connect your own repo:
+1. Start I.M.P-Node
+2. Open Settings
+3. Set Dialogue Repo Path to your local clone
+4. Save
+5. Run /repo reload
+
+Or use chat:
+ /repo connect C:\path\to\your\repo
+ /repo reload
+
+VOICE / TTS
+- pyttsx3 is still the runtime engine
+- Phase 38 adds profile-aware voice routing
+- Male/female routing is best-effort based on installed Windows voices
+- If you want to force a specific voice, put part of the voice name in the TTS Voice field
+
+SCIENTIST CORE
+Dr. Astra Voss now has a smarter, poised, slightly sultry dialogue pack and voice profile.
+
+STT
+- Vosk + sounddevice
+- Set a local model path in Settings
+- Click Dictate
+
+AI REPOSITORY INTELLIGENCE
+- GitHub scans use the GitHub repository search API
+- Hugging Face scans use the public Hub model API
+- Results are stored in:
+  ai_repository_index.json
+
+Suggested first tests:
+ /scan github text to speech python
+ /scan github local llm gguf
+ /scan huggingface gguf reasoning
+ /repos list
+ /repos show LostRuins/koboldcpp

@@ -1,0 +1,37 @@
+I.M.P-Node Phase 32 Build
+
+Added:
+- Codex archive engine
+- Encounter archive with triggered/resolved/manual records
+- Corruption archive records for triggered/resolved event phases
+- Snapshot extensions:
+  - codex_categories
+  - encounter_archive
+- Lore tab controls:
+  - category filter
+  - refresh codex
+  - archive current encounter
+- Expanded codex summary:
+  - encounter record count
+  - recovered record count
+- Persistence for codex archive state via codex_state.json and save payload
+
+Compile:
+python -m py_compile *.py systems/*.py
+
+Run:
+python run_imp_node.py
+
+Recommended smoke test:
+1. Launch the app and open Lore
+2. Confirm the top of the lore list includes Codex Summary plus category cards
+3. Change the Lore filter to Encounter Archive and verify only encounter records remain
+4. Let the shell run until an encounter or corruption event appears
+5. Open Lore again and confirm archive entries are added
+6. Click Archive Encounter to write the current encounter into the codex manually
+7. Save/reload and confirm codex history persists
+
+Verification:
+- compile pass succeeded
+- snapshot smoke test succeeded for codex_categories and encounter_archive
+- desktop UI was not fully click-tested in a live session here

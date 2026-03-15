@@ -1,0 +1,68 @@
+# Phase 37 — Dialogue Repository + Voice IO Build
+
+This build does three big things:
+
+1. Adds a full editable core dialogue repository for every registered core.
+2. Adds working text-to-speech configuration through `pyttsx3`.
+3. Adds click-to-dictate speech-to-text through `vosk` + `sounddevice`.
+
+## What's in the repository
+Open `core_dialogue_repository/` and you will see:
+
+- `repository.json`
+- `README.md`
+- `cores/<CoreName>/manifest.json`
+- `cores/<CoreName>/actions.json`
+- `cores/<CoreName>/intents/*.json`
+
+Edit those files to grow each core's voice, reactions, and action catalog.
+
+## Connect a repository
+### Local folder
+In the app chat:
+`/repo connect C:\path\to\your\core_dialogue_repository`
+
+### Git repository URL
+In the app chat:
+`/repo connect https://github.com/yourname/your-imp-dialogue-repo.git`
+
+The app will clone or pull into `external_dialogue_repo/` if Git is installed.
+
+### Useful repository commands
+- `/repo status`
+- `/repo cores`
+- `/repo core Guardian`
+- `/repo reload`
+
+## Voice setup
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+For speech-to-text you also need a Vosk model folder.
+Download a small English model and extract it locally, then point **Vosk Model Path** in Settings to that folder.
+
+Recommended example path:
+`C:\AI\vosk-model-small-en-us-0.15`
+
+## TTS
+- Enable **Auto Speak** to read replies automatically.
+- Use the **Voice** settings fields to set voice id, rate, and volume.
+- Click **Apply Voice** and then **Speak Last** to test.
+
+## STT
+- Set **Speech Input** to `local`
+- Set **Vosk Model Path**
+- Click **Save Connector Settings**
+- Click **Dictate** in the chat panel
+- Speak
+- Your transcript will be inserted into the chat entry
+
+## Best workflow
+1. Clone or connect your dialogue repo
+2. Edit lines under `core_dialogue_repository/cores/...`
+3. Use `/repo reload`
+4. Test the core by chatting in-app
+5. Keep expanding intents and actions until each core has its own living voice

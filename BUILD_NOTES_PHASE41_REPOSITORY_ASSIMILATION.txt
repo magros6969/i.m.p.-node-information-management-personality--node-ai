@@ -1,0 +1,35 @@
+I.M.P-Node Phase 41 — Repository Assimilation Build
+
+This build adds automatic repository assimilation so scanned GitHub and Hugging Face projects
+can be added into the local dialogue repository and used to make the node smarter.
+
+Major additions
+- DialogueRepository now supports learned_repositories/index.json and stored repository entry files.
+- Automatic ingestion can be toggled on/off.
+- /repos ingest <name>
+- /repos ingest-top [n]
+- /repos imported
+- /repo ingested
+- /repo auto <on|off>
+- /auto ingest <on|off>
+- Autonomous learning now scans, assimilates, stores facts, and evolves active-core dialogue.
+
+Files created by assimilation
+- core_dialogue_repository/learned_repositories/index.json
+- core_dialogue_repository/learned_repositories/entries/*.json
+
+Behavior
+- Ingested repositories are mapped into target cores.
+- New repository-aware lines are appended into intent files.
+- New consult actions are appended into actions.json.
+- Cognitive memory stores assimilation facts for later retrieval.
+
+Recommended test flow
+1. /scan github local llm python
+2. /repos ingest koboldcpp
+3. /repos imported
+4. /repo core Scientist
+5. /auto ingest on
+6. /auto on
+7. /auto watch huggingface gguf agent
+8. /auto run

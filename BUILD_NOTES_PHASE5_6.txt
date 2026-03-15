@@ -1,0 +1,1 @@
+Phase 5.6 connector hub shell draft\n- shell connector shortcut buttons added\n- settings now includes test event buttons for Discord, Browser, and Voice\n- test events route through chat + log so shell and companion bubble can react\n

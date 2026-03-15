@@ -1,0 +1,24 @@
+I.M.P-Node Phase 29 Build
+Added:
+- PerkEngine with unlockable perks, trait unlocks, active effect aggregation, and codex records
+- CorruptionEventEngine with timed anomaly events, severity tiers, containment resolution, and codex event history
+- SnapshotV2 extensions: traits, perks, corruption_events, active_effects, codex_progress
+- IMPNodeEngine integration for perk unlock flow, corruption event ticking, containment rewards, persistence, and codex summaries
+- HiveApp progression/lore UI updates for perk list, trait summary, active corruption events, and codex aggregation
+
+Compile:
+python -m py_compile *.py systems/*.py
+
+Run:
+python run_imp_node.py
+
+Recommended smoke test:
+1. Launch app
+2. Open Progression tab
+3. Confirm Perks & Traits panel populates
+4. Upgrade a few skills to create/consume skill points
+5. Unlock Glitch Tolerance or another available perk
+6. Confirm trait appears in progression summary
+7. Let the app run under elevated corruption to surface a corruption event
+8. Resolve selected event from Progression tab
+9. Open Lore tab and confirm Codex Summary + perk/event entries appear

@@ -1,0 +1,28 @@
+Phase 41 Quick Guide
+
+Goal:
+Automatically add scanned repositories into the node's own repository so the system can learn from them.
+
+Manual commands
+- /scan github <query>
+- /scan huggingface <query>
+- /repos ingest <name>
+- /repos ingest-top 5
+- /repos imported
+
+Automatic assimilation
+- /auto ingest on
+- /auto on
+- /auto watch github speech to text python
+- /auto watch huggingface gguf reasoning
+- /auto run
+
+Where the learned data goes
+- core_dialogue_repository/learned_repositories/index.json
+- core_dialogue_repository/learned_repositories/entries/*.json
+
+What changes after ingestion
+- Repository summaries are stored locally.
+- Target cores receive new repository-aware lines.
+- Actions gain 'Consult <repo>' entries.
+- Cognitive memory stores facts about assimilated repos.

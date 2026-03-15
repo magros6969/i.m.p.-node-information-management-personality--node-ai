@@ -1,0 +1,33 @@
+I.M.P-Node Phase 31 Build
+
+Added:
+- Inventory item comparison against currently equipped gear
+- Shop purchase comparison against current loadout
+- Sell preview block showing stack-aware liquidation value
+- Snapshot extensions:
+  - inventory_compare
+  - shop_compare
+- Inventory detail panel now includes:
+  - equip/use action guidance
+  - comparison verdict
+  - stat deltas
+  - sell preview
+- Shop detail panel now includes:
+  - affordability preview
+  - post-purchase balance
+  - compare-versus-equipped summary
+
+Compile:
+python -m py_compile *.py systems/*.py
+
+Run:
+python run_imp_node.py
+
+Recommended smoke test:
+1. Launch the app and open Inventory
+2. Select a gear item and confirm the detail panel shows Comparison + Sell Preview
+3. Equip a different item in the same slot and reselect the original item
+4. Confirm score delta and stat deltas update
+5. Open Market > Shop Inventory
+6. Select a shop gear item and confirm the Purchase Preview shows cost, balance, and comparison
+7. Buy or sell an item and confirm credits + UI refresh update immediately

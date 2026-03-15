@@ -1,0 +1,26 @@
+IMP-Node Phase 34.1 Core Stabilization Hotfix
+
+Purpose
+- Fix the real HiveApp class boundary regression in hive_app.py.
+
+Root cause
+- _run_faction_operation was emitted at top level instead of as a HiveApp method.
+- That caused every subsequent intended HiveApp method to be nested inside the top-level function.
+- Result: bound UI callbacks like _toggle_tts were not methods on HiveApp at runtime.
+
+Fix applied
+- Re-indented _run_faction_operation into the HiveApp class.
+- Restored all subsequent methods as proper HiveApp methods, including:
+  - _build_worldmap_tab
+  - _toggle_tts
+  - _speak_last
+  - poll
+  - _on_close
+- Verified compile pass for all Python files in the build.
+
+Validation
+- AST validation confirms _run_faction_operation, _toggle_tts, and _speak_last are methods of HiveApp.
+- py_compile pass succeeded across the full project tree.
+
+Run
+python run_imp_node.py

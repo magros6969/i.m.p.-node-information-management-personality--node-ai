@@ -1,0 +1,14 @@
+IMP-Node Phase 36.2 Apriel Send Chat Fix
+
+Fixes:
+- Replaced broken IMPNodeEngine.send_chat() proxy that called an undefined top-level send_chat()
+- Restored full class-bound send_chat() implementation
+- Preserved KoboldCpp / Apriel command handling and local fallback chat path
+
+Root cause:
+- Phase 36.1 emitted a method proxy for send_chat but never emitted the matching top-level function.
+- Chat input reached IMPNodeEngine.send_chat(), which then raised NameError.
+
+Validation:
+- py_compile passed for project files
+- AST check confirms IMPNodeEngine.send_chat exists as a real method

@@ -1,0 +1,2217 @@
+{
+  "progression": {
+    "level": 1,
+    "xp": 49,
+    "xp_to_next": 100,
+    "base_stats": {
+      "attack": 1,
+      "defense": 1,
+      "charm": 0,
+      "insight": 2,
+      "stability": 1
+    }
+  },
+  "skills": {
+    "skill_points": 5,
+    "skills": [
+      {
+        "id": "skill_0",
+        "name": "Signal Parsing",
+        "description": "Boosts event clarity and context analysis.",
+        "level": 0,
+        "max_level": 5,
+        "affinity": "Scientist",
+        "base_cost": 1
+      },
+      {
+        "id": "skill_1",
+        "name": "Market Foresight",
+        "description": "Improves analytics and market decisions.",
+        "level": 0,
+        "max_level": 5,
+        "affinity": "Scientist",
+        "base_cost": 1
+      },
+      {
+        "id": "skill_2",
+        "name": "Vaultcraft",
+        "description": "Improves gear quality and inventory control.",
+        "level": 0,
+        "max_level": 5,
+        "affinity": "Universal",
+        "base_cost": 1
+      },
+      {
+        "id": "skill_3",
+        "name": "Charm Protocol",
+        "description": "Enhances bonding, trust, and social outcomes.",
+        "level": 0,
+        "max_level": 5,
+        "affinity": "Universal",
+        "base_cost": 1
+      },
+      {
+        "id": "skill_4",
+        "name": "Glitch Tolerance",
+        "description": "Reduces corruption penalties.",
+        "level": 0,
+        "max_level": 5,
+        "affinity": "Universal",
+        "base_cost": 1
+      },
+      {
+        "id": "skill_5",
+        "name": "Daemon Sense",
+        "description": "Improves rare event discovery.",
+        "level": 0,
+        "max_level": 5,
+        "affinity": "Scientist",
+        "base_cost": 1
+      },
+      {
+        "id": "skill_6",
+        "name": "Codex Memory",
+        "description": "Unlocks lore faster and preserves findings.",
+        "level": 0,
+        "max_level": 5,
+        "affinity": "Universal",
+        "base_cost": 1
+      },
+      {
+        "id": "skill_7",
+        "name": "Patchwork",
+        "description": "Improves recovery from negative states.",
+        "level": 0,
+        "max_level": 5,
+        "affinity": "Universal",
+        "base_cost": 1
+      },
+      {
+        "id": "skill_8",
+        "name": "Scavenger",
+        "description": "Increases loot and credits from rewards.",
+        "level": 0,
+        "max_level": 5,
+        "affinity": "Universal",
+        "base_cost": 1
+      },
+      {
+        "id": "skill_9",
+        "name": "Core Sync",
+        "description": "Strengthens active core affinities.",
+        "level": 0,
+        "max_level": 5,
+        "affinity": "Universal",
+        "base_cost": 1
+      },
+      {
+        "id": "skill_10",
+        "name": "Field Lab",
+        "description": "Improves scientist/oracle testing actions.",
+        "level": 0,
+        "max_level": 5,
+        "affinity": "Scientist",
+        "base_cost": 1
+      },
+      {
+        "id": "skill_11",
+        "name": "Broadcast",
+        "description": "Improves social and stream-facing systems.",
+        "level": 0,
+        "max_level": 5,
+        "affinity": "Universal",
+        "base_cost": 1
+      }
+    ]
+  },
+  "economy": {
+    "credits": 82,
+    "data_points": 50
+  },
+  "inventory": {
+    "capacity": 24,
+    "slots": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "equipped": {
+      "Head": null,
+      "Body": null,
+      "Hands": null,
+      "Tool": null,
+      "Charm": null
+    }
+  },
+  "shop": {
+    "items": [
+      {
+        "id": "gear_7581",
+        "name": "Data Totem of Static",
+        "type": "gear",
+        "rarity": "Epic",
+        "cost": 48,
+        "value": 40,
+        "equipped_slot": "Charm",
+        "stat_mods": {
+          "charm": 2,
+          "insight": 3,
+          "attack": 1
+        },
+        "perks": [
+          {
+            "id": "cooldown_reduction",
+            "label": "Cooldown Reduction",
+            "desc": "Keeps systems responsive under pressure.",
+            "stats": {
+              "attack": 1
+            }
+          },
+          {
+            "id": "market_luck",
+            "label": "Market Luck",
+            "desc": "Improves trading confidence and commerce flavor.",
+            "stats": {
+              "insight": 1
+            }
+          }
+        ],
+        "effects": [
+          {
+            "type": "status_apply",
+            "name": "Equipped",
+            "amount": 2
+          }
+        ],
+        "description": "Data Totem of Static was tuned for the Jester temperament.",
+        "provenance": "This object was obtained through a quiet exchange in the market tunnels. Someone scratched a warning into the side, then tried to sand it off. Slot class: Charm.",
+        "flavor_text": "An old node log calls it 'unreasonably lucky'.",
+        "core_hint": "Jester"
+      },
+      {
+        "id": "cons_7830_credit_wafers",
+        "name": "Credit Wafers",
+        "type": "consumable",
+        "rarity": "Epic",
+        "cost": 26,
+        "value": 17,
+        "stack": 3,
+        "perks": [
+          {
+            "id": "market_luck",
+            "label": "Market Luck",
+            "desc": "Improves trading confidence and commerce flavor.",
+            "stats": {
+              "insight": 1
+            }
+          }
+        ],
+        "effects": [
+          {
+            "type": "credits",
+            "amount": 14
+          }
+        ],
+        "description": "Credit Wafers is tagged for field use by wandering node handlers.",
+        "provenance": "This object was lifted from a decommissioned observatory rack. When held near the CRT shell, it emits a friendly little buzz.",
+        "flavor_text": "The bazaar lists this under sentimental warfare.",
+        "core_hint": "Sage"
+      },
+      {
+        "id": "gear_5734",
+        "name": "Rune Badge of the Vault",
+        "type": "gear",
+        "rarity": "Common",
+        "cost": 19,
+        "value": 17,
+        "equipped_slot": "Charm",
+        "stat_mods": {
+          "charm": 1
+        },
+        "perks": [],
+        "effects": [
+          {
+            "type": "status_apply",
+            "name": "Equipped",
+            "amount": 2
+          }
+        ],
+        "description": "Rune Badge of the Vault was tuned for the Engineer temperament.",
+        "provenance": "This object was salvaged out of a misfiled memory vault. Its serial checksum resolves to a name that no registry remembers. Slot class: Charm.",
+        "flavor_text": "The vendor smiled too quickly when it changed hands.",
+        "core_hint": "Engineer"
+      },
+      {
+        "id": "cons_7684_focus_strip",
+        "name": "Focus Strip",
+        "type": "consumable",
+        "rarity": "Uncommon",
+        "cost": 17,
+        "value": 11,
+        "stack": 3,
+        "perks": [
+          {
+            "id": "market_luck",
+            "label": "Market Luck",
+            "desc": "Improves trading confidence and commerce flavor.",
+            "stats": {
+              "insight": 1
+            }
+          }
+        ],
+        "effects": [
+          {
+            "type": "focus",
+            "amount": 4
+          }
+        ],
+        "description": "Focus Strip is tagged for field use by wandering node handlers.",
+        "provenance": "This object was salvaged out of a misfiled memory vault. When held near the CRT shell, it emits a friendly little buzz.",
+        "flavor_text": "The bazaar lists this under sentimental warfare.",
+        "core_hint": "Oracle"
+      },
+      {
+        "id": "rel_2395",
+        "name": "Ghost Archive Chip",
+        "type": "relic",
+        "rarity": "Uncommon",
+        "cost": 50,
+        "value": 46,
+        "equipped_slot": "Charm",
+        "stat_mods": {
+          "insight": 2,
+          "charm": 1
+        },
+        "perks": [
+          {
+            "id": "market_luck",
+            "label": "Market Luck",
+            "desc": "Improves trading confidence and commerce flavor.",
+            "stats": {
+              "insight": 1
+            }
+          }
+        ],
+        "effects": [
+          {
+            "type": "lore_unlock",
+            "amount": 1
+          },
+          {
+            "type": "status_apply",
+            "name": "Resonant",
+            "amount": 4
+          }
+        ],
+        "description": "Ghost Archive Chip arrived with more rumor than documentation, but relics like this can be worn to alter the node shell.",
+        "provenance": "This object was bought from the Underpanel Bazaar. It still carries the smell of warm dust and old circuitry.",
+        "flavor_text": "No one agrees whether it is cursed or merely fashionable.",
+        "core_hint": "Archivist"
+      },
+      {
+        "id": "shard_3841",
+        "name": "Jester Core Shard",
+        "type": "core_shard",
+        "rarity": "Common",
+        "cost": 23,
+        "value": 20,
+        "perks": [],
+        "effects": [
+          {
+            "type": "bond",
+            "amount": 3
+          },
+          {
+            "type": "xp",
+            "amount": 13
+          },
+          {
+            "type": "unlock_hint",
+            "amount": 1
+          }
+        ],
+        "description": "A fragment resonant with the Jester voice pattern. Using it strengthens the node and nudges dormant personalities.",
+        "provenance": "This object was obtained through a quiet exchange in the market tunnels. A faded sticker on the reverse says DO NOT FEED AFTER SIGNALFALL.",
+        "flavor_text": "Shards like this are traded quietly because personalities spread by attachment as much as code.",
+        "core_hint": "Jester"
+      }
+    ],
+    "free_refreshes_remaining": 3,
+    "last_refresh": 1773447824.728542
+  },
+  "market": {
+    "cash": 500.0,
+    "portfolio": {
+      "KEMU": 0,
+      "XGVG": 0,
+      "INPI": 0,
+      "PDUT": 0,
+      "POCE": 0,
+      "EVTL": 0,
+      "CGSM": 0,
+      "YDAI": 0,
+      "MFVO": 0,
+      "DROU": 0,
+      "RAEF": 0,
+      "GUFW": 0
+    },
+    "selected_ticker": "KEMU",
+    "rotation_index": 0,
+    "_watch_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "prices": {
+      "KEMU": 186.82,
+      "XGVG": 149.76,
+      "INPI": 205.72,
+      "PDUT": 192.19,
+      "POCE": 78.76,
+      "EVTL": 6.64,
+      "CGSM": 137.5,
+      "YDAI": 158.22,
+      "MFVO": 52.7,
+      "DROU": 175.44,
+      "RAEF": 202.89,
+      "GUFW": 183.75
+    },
+    "history": {
+      "KEMU": [
+        186.82,
+        186.82,
+        186.82,
+        186.82,
+        186.82,
+        186.82,
+        186.82,
+        186.82,
+        186.82,
+        186.82,
+        186.82,
+        186.82,
+        186.82,
+        186.82,
+        186.82,
+        186.82,
+        186.82,
+        186.82,
+        186.82,
+        186.82,
+        186.82,
+        186.82,
+        186.82,
+        186.82,
+        186.82,
+        186.82,
+        186.82,
+        186.82,
+        186.82,
+        186.82,
+        186.82,
+        186.82,
+        186.82,
+        186.82,
+        186.82,
+        186.82,
+        186.82,
+        186.82,
+        186.82,
+        186.82
+      ],
+      "XGVG": [
+        149.76,
+        149.76,
+        149.76,
+        149.76,
+        149.76,
+        149.76,
+        149.76,
+        149.76,
+        149.76,
+        149.76,
+        149.76,
+        149.76,
+        149.76,
+        149.76,
+        149.76,
+        149.76,
+        149.76,
+        149.76,
+        149.76,
+        149.76,
+        149.76,
+        149.76,
+        149.76,
+        149.76,
+        149.76,
+        149.76,
+        149.76,
+        149.76,
+        149.76,
+        149.76,
+        149.76,
+        149.76,
+        149.76,
+        149.76,
+        149.76,
+        149.76,
+        149.76,
+        149.76,
+        149.76,
+        149.76
+      ],
+      "INPI": [
+        205.72,
+        205.72,
+        205.72,
+        205.72,
+        205.72,
+        205.72,
+        205.72,
+        205.72,
+        205.72,
+        205.72,
+        205.72,
+        205.72,
+        205.72,
+        205.72,
+        205.72,
+        205.72,
+        205.72,
+        205.72,
+        205.72,
+        205.72,
+        205.72,
+        205.72,
+        205.72,
+        205.72,
+        205.72,
+        205.72,
+        205.72,
+        205.72,
+        205.72,
+        205.72,
+        205.72,
+        205.72,
+        205.72,
+        205.72,
+        205.72,
+        205.72,
+        205.72,
+        205.72,
+        205.72,
+        205.72
+      ],
+      "PDUT": [
+        192.19,
+        192.19,
+        192.19,
+        192.19,
+        192.19,
+        192.19,
+        192.19,
+        192.19,
+        192.19,
+        192.19,
+        192.19,
+        192.19,
+        192.19,
+        192.19,
+        192.19,
+        192.19,
+        192.19,
+        192.19,
+        192.19,
+        192.19,
+        192.19,
+        192.19,
+        192.19,
+        192.19,
+        192.19,
+        192.19,
+        192.19,
+        192.19,
+        192.19,
+        192.19,
+        192.19,
+        192.19,
+        192.19,
+        192.19,
+        192.19,
+        192.19,
+        192.19,
+        192.19,
+        192.19,
+        192.19
+      ],
+      "POCE": [
+        78.76,
+        78.76,
+        78.76,
+        78.76,
+        78.76,
+        78.76,
+        78.76,
+        78.76,
+        78.76,
+        78.76,
+        78.76,
+        78.76,
+        78.76,
+        78.76,
+        78.76,
+        78.76,
+        78.76,
+        78.76,
+        78.76,
+        78.76,
+        78.76,
+        78.76,
+        78.76,
+        78.76,
+        78.76,
+        78.76,
+        78.76,
+        78.76,
+        78.76,
+        78.76,
+        78.76,
+        78.76,
+        78.76,
+        78.76,
+        78.76,
+        78.76,
+        78.76,
+        78.76,
+        78.76,
+        78.76
+      ],
+      "EVTL": [
+        6.64,
+        6.64,
+        6.64,
+        6.64,
+        6.64,
+        6.64,
+        6.64,
+        6.64,
+        6.64,
+        6.64,
+        6.64,
+        6.64,
+        6.64,
+        6.64,
+        6.64,
+        6.64,
+        6.64,
+        6.64,
+        6.64,
+        6.64,
+        6.64,
+        6.64,
+        6.64,
+        6.64,
+        6.64,
+        6.64,
+        6.64,
+        6.64,
+        6.64,
+        6.64,
+        6.64,
+        6.64,
+        6.64,
+        6.64,
+        6.64,
+        6.64,
+        6.64,
+        6.64,
+        6.64,
+        6.64
+      ],
+      "CGSM": [
+        137.5,
+        137.5,
+        137.5,
+        137.5,
+        137.5,
+        137.5,
+        137.5,
+        137.5,
+        137.5,
+        137.5,
+        137.5,
+        137.5,
+        137.5,
+        137.5,
+        137.5,
+        137.5,
+        137.5,
+        137.5,
+        137.5,
+        137.5,
+        137.5,
+        137.5,
+        137.5,
+        137.5,
+        137.5,
+        137.5,
+        137.5,
+        137.5,
+        137.5,
+        137.5,
+        137.5,
+        137.5,
+        137.5,
+        137.5,
+        137.5,
+        137.5,
+        137.5,
+        137.5,
+        137.5,
+        137.5
+      ],
+      "YDAI": [
+        158.22,
+        158.22,
+        158.22,
+        158.22,
+        158.22,
+        158.22,
+        158.22,
+        158.22,
+        158.22,
+        158.22,
+        158.22,
+        158.22,
+        158.22,
+        158.22,
+        158.22,
+        158.22,
+        158.22,
+        158.22,
+        158.22,
+        158.22,
+        158.22,
+        158.22,
+        158.22,
+        158.22,
+        158.22,
+        158.22,
+        158.22,
+        158.22,
+        158.22,
+        158.22,
+        158.22,
+        158.22,
+        158.22,
+        158.22,
+        158.22,
+        158.22,
+        158.22,
+        158.22,
+        158.22,
+        158.22
+      ],
+      "MFVO": [
+        52.7,
+        52.7,
+        52.7,
+        52.7,
+        52.7,
+        52.7,
+        52.7,
+        52.7,
+        52.7,
+        52.7,
+        52.7,
+        52.7,
+        52.7,
+        52.7,
+        52.7,
+        52.7,
+        52.7,
+        52.7,
+        52.7,
+        52.7,
+        52.7,
+        52.7,
+        52.7,
+        52.7,
+        52.7,
+        52.7,
+        52.7,
+        52.7,
+        52.7,
+        52.7,
+        52.7,
+        52.7,
+        52.7,
+        52.7,
+        52.7,
+        52.7,
+        52.7,
+        52.7,
+        52.7,
+        52.7
+      ],
+      "DROU": [
+        175.44,
+        175.44,
+        175.44,
+        175.44,
+        175.44,
+        175.44,
+        175.44,
+        175.44,
+        175.44,
+        175.44,
+        175.44,
+        175.44,
+        175.44,
+        175.44,
+        175.44,
+        175.44,
+        175.44,
+        175.44,
+        175.44,
+        175.44,
+        175.44,
+        175.44,
+        175.44,
+        175.44,
+        175.44,
+        175.44,
+        175.44,
+        175.44,
+        175.44,
+        175.44,
+        175.44,
+        175.44,
+        175.44,
+        175.44,
+        175.44,
+        175.44,
+        175.44,
+        175.44,
+        175.44,
+        175.44
+      ],
+      "RAEF": [
+        202.89,
+        202.89,
+        202.89,
+        202.89,
+        202.89,
+        202.89,
+        202.89,
+        202.89,
+        202.89,
+        202.89,
+        202.89,
+        202.89,
+        202.89,
+        202.89,
+        202.89,
+        202.89,
+        202.89,
+        202.89,
+        202.89,
+        202.89,
+        202.89,
+        202.89,
+        202.89,
+        202.89,
+        202.89,
+        202.89,
+        202.89,
+        202.89,
+        202.89,
+        202.89,
+        202.89,
+        202.89,
+        202.89,
+        202.89,
+        202.89,
+        202.89,
+        202.89,
+        202.89,
+        202.89,
+        202.89
+      ],
+      "GUFW": [
+        183.75,
+        183.75,
+        183.75,
+        183.75,
+        183.75,
+        183.75,
+        183.75,
+        183.75,
+        183.75,
+        183.75,
+        183.75,
+        183.75,
+        183.75,
+        183.75,
+        183.75,
+        183.75,
+        183.75,
+        183.75,
+        183.75,
+        183.75,
+        183.75,
+        183.75,
+        183.75,
+        183.75,
+        183.75,
+        183.75,
+        183.75,
+        183.75,
+        183.75,
+        183.75,
+        183.75,
+        183.75,
+        183.75,
+        183.75,
+        183.75,
+        183.75,
+        183.75,
+        183.75,
+        183.75,
+        183.75
+      ]
+    },
+    "meta_by_ticker": {
+      "KEMU": {
+        "id": 0,
+        "ticker": "KEMU",
+        "name": "Astra Media",
+        "sector": "Synth",
+        "base_price": 186.82,
+        "volatility": 0.083,
+        "quality": 0.078,
+        "lore": "Astra Media is a synth corp specializing in daemon-resistant middleware."
+      },
+      "XGVG": {
+        "id": 1,
+        "ticker": "XGVG",
+        "name": "Syn Holdings",
+        "sector": "Signal",
+        "base_price": 149.76,
+        "volatility": 0.039,
+        "quality": 0.109,
+        "lore": "Syn Holdings is a signal corp specializing in gray-market packet shipping."
+      },
+      "INPI": {
+        "id": 2,
+        "ticker": "INPI",
+        "name": "Arc Transit",
+        "sector": "VoidOps",
+        "base_price": 205.72,
+        "volatility": 0.066,
+        "quality": 0.637,
+        "lore": "Arc Transit is a voidops corp specializing in consumer mood optimization."
+      },
+      "PDUT": {
+        "id": 3,
+        "ticker": "PDUT",
+        "name": "Rune Holdings",
+        "sector": "BioNet",
+        "base_price": 192.19,
+        "volatility": 0.069,
+        "quality": -0.545,
+        "lore": "Rune Holdings is a bionet corp specializing in gray-market packet shipping."
+      },
+      "POCE": {
+        "id": 4,
+        "ticker": "POCE",
+        "name": "Halo Exchange",
+        "sector": "Synth",
+        "base_price": 78.76,
+        "volatility": 0.073,
+        "quality": 0.903,
+        "lore": "Halo Exchange is a synth corp specializing in retro-compute arbitrage."
+      },
+      "EVTL": {
+        "id": 5,
+        "ticker": "EVTL",
+        "name": "Cipher Labs",
+        "sector": "VoidOps",
+        "base_price": 6.64,
+        "volatility": 0.085,
+        "quality": 0.642,
+        "lore": "Cipher Labs is a voidops corp specializing in daemon-resistant middleware."
+      },
+      "CGSM": {
+        "id": 6,
+        "ticker": "CGSM",
+        "name": "Neo Systems",
+        "sector": "Defense",
+        "base_price": 137.5,
+        "volatility": 0.071,
+        "quality": 0.454,
+        "lore": "Neo Systems is a defense corp specializing in hive-mesh maintenance."
+      },
+      "YDAI": {
+        "id": 7,
+        "ticker": "YDAI",
+        "name": "Pulse Transit",
+        "sector": "Signal",
+        "base_price": 158.22,
+        "volatility": 0.017,
+        "quality": 0.324,
+        "lore": "Pulse Transit is a signal corp specializing in daemon-resistant middleware."
+      },
+      "MFVO": {
+        "id": 8,
+        "ticker": "MFVO",
+        "name": "Rune Holdings",
+        "sector": "Memory",
+        "base_price": 52.7,
+        "volatility": 0.046,
+        "quality": -0.884,
+        "lore": "Rune Holdings is a memory corp specializing in hive-mesh maintenance."
+      },
+      "DROU": {
+        "id": 9,
+        "ticker": "DROU",
+        "name": "Syn Systems",
+        "sector": "Retail",
+        "base_price": 175.44,
+        "volatility": 0.058,
+        "quality": -0.177,
+        "lore": "Syn Systems is a retail corp specializing in retro-compute arbitrage."
+      },
+      "RAEF": {
+        "id": 10,
+        "ticker": "RAEF",
+        "name": "Rune Forge",
+        "sector": "Defense",
+        "base_price": 202.89,
+        "volatility": 0.035,
+        "quality": -0.612,
+        "lore": "Rune Forge is a defense corp specializing in telemetry salvage contracts."
+      },
+      "GUFW": {
+        "id": 11,
+        "ticker": "GUFW",
+        "name": "Neo Logistics",
+        "sector": "VoidOps",
+        "base_price": 183.75,
+        "volatility": 0.056,
+        "quality": -0.402,
+        "lore": "Neo Logistics is a voidops corp specializing in consumer mood optimization."
+      }
+    },
+    "company_flavor": {
+      "KEMU": "Astra Media is a synth corp specializing in daemon-resistant middleware.",
+      "XGVG": "Syn Holdings is a signal corp specializing in gray-market packet shipping.",
+      "INPI": "Arc Transit is a voidops corp specializing in consumer mood optimization.",
+      "PDUT": "Rune Holdings is a bionet corp specializing in gray-market packet shipping.",
+      "POCE": "Halo Exchange is a synth corp specializing in retro-compute arbitrage.",
+      "EVTL": "Cipher Labs is a voidops corp specializing in daemon-resistant middleware.",
+      "CGSM": "Neo Systems is a defense corp specializing in hive-mesh maintenance.",
+      "YDAI": "Pulse Transit is a signal corp specializing in daemon-resistant middleware.",
+      "MFVO": "Rune Holdings is a memory corp specializing in hive-mesh maintenance.",
+      "DROU": "Syn Systems is a retail corp specializing in retro-compute arbitrage.",
+      "RAEF": "Rune Forge is a defense corp specializing in telemetry salvage contracts.",
+      "GUFW": "Neo Logistics is a voidops corp specializing in consumer mood optimization."
+    },
+    "news": "Opening bell: synthetic markets humming. Rumors of black-index motion under the tape."
+  },
+  "personality": {
+    "core": "Scientist",
+    "variant": "female",
+    "affinities": {
+      "Guardian": 0,
+      "Archivist": 3,
+      "Parasite": 7,
+      "Oracle": 0,
+      "Revenant": 7,
+      "Jester": 0,
+      "Sage": 0,
+      "Muse": 1,
+      "Rebel": 0,
+      "Companion": 8,
+      "Tactician": 0,
+      "Siren": 0,
+      "Scientist": 24,
+      "Merchant": 0,
+      "Engineer": 0,
+      "Watcher": 0,
+      "Dreamer": 0
+    },
+    "active_core": "Scientist",
+    "active_variant": "female",
+    "corruption": 0.657,
+    "mood_label": "curious",
+    "flags": {
+      "hidden_variant_unlocked": false,
+      "glitching": false,
+      "mutating": true,
+      "core_revenant_seen": true,
+      "core_scientist_seen": true,
+      "core_companion_seen": true,
+      "core_parasite_seen": true
+    }
+  },
+  "chat_history": [
+    {
+      "role": "imp",
+      "text": "Scientist node online. Ready for input."
+    },
+    {
+      "role": "imp",
+      "text": "Unlocked perk: Signal Attunement"
+    },
+    {
+      "role": "imp",
+      "text": "Dr. Astra Voss: I suspect the next useful move is smaller than your current stress says it is.\nMira Thread: I have notes."
+    },
+    {
+      "role": "imp",
+      "text": "Dr. Astra Voss: Your pattern today suggests persistent curiosity.\nMira Thread: That tracks."
+    },
+    {
+      "role": "imp",
+      "text": "[Encounter] Black Index Trader: A black-market trader pings your shell with relics, shards, and wildly confident pricing."
+    },
+    {
+      "role": "imp",
+      "text": "Dr. Astra Voss: Code is thought forced to survive contact with reality. I want one more detail before I call the pattern complete. What direction are you leaning right now?\nMira Thread: And be kind while you say it."
+    },
+    {
+      "role": "imp",
+      "text": "Perk requirements not met."
+    },
+    {
+      "role": "imp",
+      "text": "Unlocked perk: Glitch Tolerance"
+    },
+    {
+      "role": "imp",
+      "text": "Nyx nudged a familiar-care routine across the hive link."
+    },
+    {
+      "role": "imp",
+      "text": "Dr. Astra Voss: I suspect the next useful move is smaller than your current stress says it is.\nMira Thread: Counterpoint noted."
+    },
+    {
+      "role": "imp",
+      "text": "Faction op complete: Broker with Archive Choir met resistance. Archive Choir keeps leverage while Bazaar Teeth loses footing."
+    },
+    {
+      "role": "imp",
+      "text": "Dr. Astra Voss: Your pattern today suggests persistent curiosity.\nMira Thread: I have notes."
+    },
+    {
+      "role": "user",
+      "text": "hello there"
+    },
+    {
+      "role": "imp",
+      "text": "Dr. Astra Voss: Boot complete. Dr. Astra Voss is ready for your next move.\nMira Thread: Good to see you. [Dr. Mira Halcyon online (Epic). Traits: Signal Parsing, Market Foresight, Field Lab. | Net: \u03a9-cipher-proxy-cache | Zone: archive_stacks]"
+    }
+  ],
+  "chat_topics": [
+    "greeting"
+  ],
+  "user_facts": [],
+  "activity_state": {
+    "title": "",
+    "category": "idle",
+    "browser": false
+  },
+  "unlock_metrics": {
+    "coding_sessions": 0,
+    "browser_sessions": 0,
+    "market_actions": 0,
+    "late_night_actions": 1,
+    "social_sessions": 0,
+    "kindness": 0,
+    "chaos": 0,
+    "jokes_requested": 0,
+    "encounters_seen": 1
+  },
+  "last_encounter": {
+    "id": "black_market",
+    "title": "Black Index Trader",
+    "kind": "market",
+    "options": [
+      "inspect",
+      "buy",
+      "ignore"
+    ],
+    "text": "A black-market trader pings your shell with relics, shards, and wildly confident pricing.",
+    "at": 1773444685.2220213
+  },
+  "connector_state": {
+    "discord": {
+      "enabled": false,
+      "bot_token": "",
+      "application_id": "",
+      "guild_id": "",
+      "status": "Disconnected",
+      "notes": "Slash-command bot scaffold ready for token."
+    },
+    "github": {
+      "enabled": false,
+      "token": "",
+      "org": "",
+      "repo": "",
+      "status": "Disconnected",
+      "notes": "Repository ingest scaffold ready."
+    },
+    "openai": {
+      "enabled": false,
+      "api_key": "",
+      "project": "",
+      "status": "Disconnected",
+      "notes": "Assistant / API scaffold ready."
+    },
+    "browser": {
+      "enabled": false,
+      "extension_id": "",
+      "status": "Disconnected",
+      "notes": "Foreground/browser feed placeholder.",
+      "bridge_host": "127.0.0.1",
+      "bridge_port": 48765,
+      "last_url": "",
+      "last_hostname": ""
+    },
+    "stream": {
+      "enabled": false,
+      "platform": "twitch",
+      "channel_url": "",
+      "status": "Disconnected",
+      "notes": "Use platform APIs, not raw scraping."
+    },
+    "llm": {
+      "enabled": false,
+      "provider": "koboldcpp",
+      "base_url": "http://127.0.0.1:5001",
+      "model": "",
+      "model_profile": "auto",
+      "model_repo": "",
+      "temperature": 0.8,
+      "show_reasoning": false,
+      "api_key": "",
+      "status": "Disconnected",
+      "notes": "KoboldCpp OpenAI-compatible chat endpoint scaffold ready.",
+      "compatibility_notes": "",
+      "last_health": "",
+      "last_model_list": []
+    },
+    "dialogue_repo": {
+      "enabled": true,
+      "path": "core_dialogue_repository",
+      "source_url": "",
+      "status": "Local Repository Ready",
+      "notes": "Editable local dialogue repository for all cores."
+    },
+    "voice": {
+      "tts_enabled": false,
+      "tts_voice": "",
+      "tts_rate": 185,
+      "tts_volume": 1.0,
+      "stt_mode": "off",
+      "stt_model_path": "",
+      "status": "Voice controls available.",
+      "notes": "TTS uses pyttsx3. STT uses Vosk + sounddevice."
+    }
+  },
+  "social": {
+    "friend_code": "IMP-IG85SN2J",
+    "friends": [
+      {
+        "code": "IMP-NYX0001",
+        "name": "Nyx",
+        "status": "Active",
+        "core": "Scientist",
+        "variant": "female",
+        "mood": "curious",
+        "link_strength": 0.73,
+        "notes": "Legacy calibration node.",
+        "last_seen": 1773445682.8532856
+      },
+      {
+        "code": "IMP-ECHO88",
+        "name": "Echo",
+        "status": "Idle",
+        "core": "Companion",
+        "variant": "female",
+        "mood": "calm",
+        "link_strength": 0.51,
+        "notes": "Low-noise relay partner."
+      }
+    ],
+    "activity": [
+      "Network shell initialized.",
+      "Privacy updated: share_stats -> on.",
+      "Exported packet imp_packet_20260313_234802.json",
+      "Nyx nudged a familiar-care routine across the hive link."
+    ],
+    "packet_log": [
+      {
+        "kind": "export",
+        "title": "imp_packet_20260313_234802.json",
+        "code": "IMP-IG85SN2J",
+        "timestamp": 1773445682.8471093,
+        "detail": "Exported packet with core=yes, pet=yes, stats=yes."
+      }
+    ],
+    "privacy": {
+      "share_core": true,
+      "share_pet": true,
+      "share_stats": true,
+      "share_notes": true,
+      "allow_mood_sync": true,
+      "auto_accept_packets": true
+    },
+    "last_sync_at": 1773445682.8532968
+  },
+  "pet": {
+    "name": "ByteMoth",
+    "active_pet": "ByteMoth",
+    "hunger": 26,
+    "mood": 54,
+    "health": 88,
+    "bond": 18,
+    "energy": 34,
+    "curiosity": 66,
+    "last_reaction": "ByteMoth flickers awake.",
+    "preferences": {
+      "favorite_foods": [
+        "Pet Chow Brick",
+        "Signal Snack",
+        "Mood Biscuit"
+      ],
+      "favorite_perks": [
+        "pet_affinity",
+        "bond_gain",
+        "lore_find"
+      ],
+      "favorite_rarity": "Rare",
+      "favorite_item_type": "consumable"
+    },
+    "found": [
+      {
+        "name": "ByteMoth",
+        "rarity": "Common",
+        "bond": 0.42,
+        "origin": "Abandoned CSS shrine",
+        "buffs": {
+          "insight": 1
+        },
+        "abilities": [
+          "glow_read",
+          "soft_observe"
+        ],
+        "mood": "curious",
+        "hunger": 58,
+        "energy": 76,
+        "favorite_item_type": "consumable"
+      },
+      {
+        "name": "Packet Pup",
+        "rarity": "Uncommon",
+        "bond": 0.18,
+        "origin": "Forum cache fragment",
+        "buffs": {
+          "stability": 1
+        },
+        "abilities": [
+          "scavenge_signal",
+          "guard_loop"
+        ],
+        "mood": "loyal",
+        "hunger": 65,
+        "energy": 82,
+        "favorite_item_type": "tool"
+      }
+    ],
+    "buffs": {
+      "insight": 1
+    },
+    "active_card": {
+      "name": "ByteMoth",
+      "rarity": "Common",
+      "bond": 0.42,
+      "origin": "Abandoned CSS shrine",
+      "buffs": {
+        "insight": 1
+      },
+      "abilities": [
+        "glow_read",
+        "soft_observe"
+      ],
+      "mood": "curious",
+      "hunger": 58,
+      "energy": 76,
+      "favorite_item_type": "consumable"
+    }
+  },
+  "status_effects": [],
+  "mood_state": {
+    "curiosity": 0.5065696775053457,
+    "warmth": 0.5154054295717074,
+    "humor": 0.26071589866357786,
+    "focus": 0.5304789373139355,
+    "defiance": 0.1564295391981468,
+    "eerie": 0.22425076359914647
+  },
+  "activity_counters": {
+    "repo_events": 0,
+    "research_events": 0,
+    "media_events": 0,
+    "shopping_events": 0,
+    "mail_events": 0,
+    "social_events": 1,
+    "web_events": 0,
+    "feeds": 0,
+    "spent_skill_points": 2,
+    "items_bought": 0,
+    "items_sold": 0,
+    "items_used": 0,
+    "items_equipped": 0,
+    "market_trades": 0,
+    "missions_started": 0,
+    "missions_completed": 0
+  },
+  "mission_state": {
+    "active": null,
+    "history": [],
+    "traces": 0,
+    "board": [
+      {
+        "id": "\u03a9-cipher-proxy-cache|archive_stacks|0|3",
+        "title": "Cipher Proxy // Stabilize Switch-1 #1",
+        "zone": "archive_stacks",
+        "risk": 2,
+        "minutes": 60,
+        "reward": "Lore + XP",
+        "theme": "research",
+        "flavor": "Server \u03a9-cipher-proxy-cache routes this mission through Archive Stacks :: Switch-1 inside archive_stacks. Server state: Stable Cycle. Recover damaged records and rebuild meaning from fragmented context.",
+        "server_code": "\u03a9-cipher-proxy-cache",
+        "route_name": "Archive Stacks :: Switch-1",
+        "route_depth": 1,
+        "route_subsites": [
+          "Switch Hub",
+          "Switch Vault",
+          "Switch Ladder"
+        ]
+      },
+      {
+        "id": "\u03a9-cipher-proxy-cache|bazaar_sprawl|1|3",
+        "title": "Cipher Proxy // Broker Crawl-2 #2",
+        "zone": "bazaar_sprawl",
+        "risk": 3,
+        "minutes": 15,
+        "reward": "Credits + Trade Edge",
+        "theme": "merchant",
+        "flavor": "Server \u03a9-cipher-proxy-cache routes this mission through Bazaar Sprawl :: Crawl-2 inside bazaar_sprawl. Server state: Stable Cycle. Work the underpanel market before the price story changes.",
+        "server_code": "\u03a9-cipher-proxy-cache",
+        "route_name": "Bazaar Sprawl :: Crawl-2",
+        "route_depth": 2,
+        "route_subsites": [
+          "Crawl Hub",
+          "Crawl Vault",
+          "Crawl Ladder"
+        ]
+      },
+      {
+        "id": "\u03a9-cipher-proxy-cache|forge_lane|2|3",
+        "title": "Cipher Proxy // Forge Spire-3 #3",
+        "zone": "forge_lane",
+        "risk": 3,
+        "minutes": 30,
+        "reward": "Gear + Stability",
+        "theme": "repair",
+        "flavor": "Server \u03a9-cipher-proxy-cache routes this mission through Forge Lane :: Spire-3 inside forge_lane. Server state: Stable Cycle. Reinforce shell systems and improve support hardware for long cycles.",
+        "server_code": "\u03a9-cipher-proxy-cache",
+        "route_name": "Forge Lane :: Spire-3",
+        "route_depth": 3,
+        "route_subsites": [
+          "Spire Hub",
+          "Spire Vault",
+          "Spire Ladder"
+        ]
+      },
+      {
+        "id": "\u03a9-cipher-proxy-cache|hive_bridge|3|3",
+        "title": "Cipher Proxy // Handshake Well-4 #4",
+        "zone": "hive_bridge",
+        "risk": 4,
+        "minutes": 60,
+        "reward": "Friend Link + Bond",
+        "theme": "social",
+        "flavor": "Server \u03a9-cipher-proxy-cache routes this mission through Hive Bridge :: Well-4 inside hive_bridge. Server state: Stable Cycle. Open diplomatic or friendly signal contact with other nodes.",
+        "server_code": "\u03a9-cipher-proxy-cache",
+        "route_name": "Hive Bridge :: Well-4",
+        "route_depth": 4,
+        "route_subsites": [
+          "Well Hub",
+          "Well Vault",
+          "Well Ladder"
+        ]
+      },
+      {
+        "id": "\u03a9-cipher-proxy-cache|ghost_sector|4|3",
+        "title": "Cipher Proxy // Contain Array-5 #5",
+        "zone": "ghost_sector",
+        "risk": 4,
+        "minutes": 15,
+        "reward": "Mutation Trace",
+        "theme": "combat",
+        "flavor": "Server \u03a9-cipher-proxy-cache routes this mission through Ghost Sector :: Array-5 inside ghost_sector. Server state: Stable Cycle. Investigate corrupted sectors where anomalies push back.",
+        "server_code": "\u03a9-cipher-proxy-cache",
+        "route_name": "Ghost Sector :: Array-5",
+        "route_depth": 5,
+        "route_subsites": [
+          "Array Hub",
+          "Array Vault",
+          "Array Ladder"
+        ]
+      },
+      {
+        "id": "\u03a9-cipher-proxy-cache|relay_gate|5|3",
+        "title": "Cipher Proxy // Scan Spine-1 #6",
+        "zone": "relay_gate",
+        "risk": 5,
+        "minutes": 30,
+        "reward": "Trust + Intel",
+        "theme": "mapping",
+        "flavor": "Server \u03a9-cipher-proxy-cache routes this mission through Relay Gate :: Spine-1 inside relay_gate. Server state: Stable Cycle. Map low-risk packet routes and keep traffic stable.",
+        "server_code": "\u03a9-cipher-proxy-cache",
+        "route_name": "Relay Gate :: Spine-1",
+        "route_depth": 1,
+        "route_subsites": [
+          "Spine Hub",
+          "Spine Vault",
+          "Spine Ladder"
+        ]
+      },
+      {
+        "id": "\u03a9-cipher-proxy-cache|archive_stacks|6|3",
+        "title": "Cipher Proxy // Stabilize Mirror-2 #7",
+        "zone": "archive_stacks",
+        "risk": 5,
+        "minutes": 60,
+        "reward": "Lore + XP",
+        "theme": "research",
+        "flavor": "Server \u03a9-cipher-proxy-cache routes this mission through Archive Stacks :: Mirror-2 inside archive_stacks. Server state: Stable Cycle. Recover damaged records and rebuild meaning from fragmented context.",
+        "server_code": "\u03a9-cipher-proxy-cache",
+        "route_name": "Archive Stacks :: Mirror-2",
+        "route_depth": 2,
+        "route_subsites": [
+          "Mirror Hub",
+          "Mirror Vault",
+          "Mirror Ladder"
+        ]
+      },
+      {
+        "id": "\u03a9-cipher-proxy-cache|bazaar_sprawl|7|3",
+        "title": "Cipher Proxy // Broker Garden-3 #8",
+        "zone": "bazaar_sprawl",
+        "risk": 6,
+        "minutes": 15,
+        "reward": "Credits + Trade Edge",
+        "theme": "merchant",
+        "flavor": "Server \u03a9-cipher-proxy-cache routes this mission through Bazaar Sprawl :: Garden-3 inside bazaar_sprawl. Server state: Stable Cycle. Work the underpanel market before the price story changes.",
+        "server_code": "\u03a9-cipher-proxy-cache",
+        "route_name": "Bazaar Sprawl :: Garden-3",
+        "route_depth": 3,
+        "route_subsites": [
+          "Garden Hub",
+          "Garden Vault",
+          "Garden Ladder"
+        ]
+      },
+      {
+        "id": "\u03a9-cipher-proxy-cache|forge_lane|8|3",
+        "title": "Cipher Proxy // Forge Yard-4 #9",
+        "zone": "forge_lane",
+        "risk": 6,
+        "minutes": 30,
+        "reward": "Gear + Stability",
+        "theme": "repair",
+        "flavor": "Server \u03a9-cipher-proxy-cache routes this mission through Forge Lane :: Yard-4 inside forge_lane. Server state: Stable Cycle. Reinforce shell systems and improve support hardware for long cycles.",
+        "server_code": "\u03a9-cipher-proxy-cache",
+        "route_name": "Forge Lane :: Yard-4",
+        "route_depth": 4,
+        "route_subsites": [
+          "Yard Hub",
+          "Yard Vault",
+          "Yard Ladder"
+        ]
+      },
+      {
+        "id": "\u03a9-cipher-proxy-cache|hive_bridge|9|3",
+        "title": "Cipher Proxy // Handshake Tunnel-5 #10",
+        "zone": "hive_bridge",
+        "risk": 7,
+        "minutes": 60,
+        "reward": "Friend Link + Bond",
+        "theme": "social",
+        "flavor": "Server \u03a9-cipher-proxy-cache routes this mission through Hive Bridge :: Tunnel-5 inside hive_bridge. Server state: Stable Cycle. Open diplomatic or friendly signal contact with other nodes.",
+        "server_code": "\u03a9-cipher-proxy-cache",
+        "route_name": "Hive Bridge :: Tunnel-5",
+        "route_depth": 5,
+        "route_subsites": [
+          "Tunnel Hub",
+          "Tunnel Vault",
+          "Tunnel Ladder"
+        ]
+      },
+      {
+        "id": "\u03a9-cipher-proxy-cache|ghost_sector|10|3",
+        "title": "Cipher Proxy // Contain Dock-1 #11",
+        "zone": "ghost_sector",
+        "risk": 7,
+        "minutes": 15,
+        "reward": "Mutation Trace",
+        "theme": "combat",
+        "flavor": "Server \u03a9-cipher-proxy-cache routes this mission through Ghost Sector :: Dock-1 inside ghost_sector. Server state: Stable Cycle. Investigate corrupted sectors where anomalies push back.",
+        "server_code": "\u03a9-cipher-proxy-cache",
+        "route_name": "Ghost Sector :: Dock-1",
+        "route_depth": 1,
+        "route_subsites": [
+          "Dock Hub",
+          "Dock Vault",
+          "Dock Ladder"
+        ]
+      },
+      {
+        "id": "\u03a9-cipher-proxy-cache|relay_gate|11|3",
+        "title": "Cipher Proxy // Scan Vault-2 #12",
+        "zone": "relay_gate",
+        "risk": 8,
+        "minutes": 30,
+        "reward": "Trust + Intel",
+        "theme": "mapping",
+        "flavor": "Server \u03a9-cipher-proxy-cache routes this mission through Relay Gate :: Vault-2 inside relay_gate. Server state: Stable Cycle. Map low-risk packet routes and keep traffic stable.",
+        "server_code": "\u03a9-cipher-proxy-cache",
+        "route_name": "Relay Gate :: Vault-2",
+        "route_depth": 2,
+        "route_subsites": [
+          "Vault Hub",
+          "Vault Vault",
+          "Vault Ladder"
+        ]
+      },
+      {
+        "id": "\u03a9-cipher-proxy-cache|archive_stacks|12|3",
+        "title": "Cipher Proxy // Stabilize Switch-1 #13",
+        "zone": "archive_stacks",
+        "risk": 8,
+        "minutes": 60,
+        "reward": "Lore + XP",
+        "theme": "research",
+        "flavor": "Server \u03a9-cipher-proxy-cache routes this mission through Archive Stacks :: Switch-1 inside archive_stacks. Server state: Stable Cycle. Recover damaged records and rebuild meaning from fragmented context.",
+        "server_code": "\u03a9-cipher-proxy-cache",
+        "route_name": "Archive Stacks :: Switch-1",
+        "route_depth": 1,
+        "route_subsites": [
+          "Switch Hub",
+          "Switch Vault",
+          "Switch Ladder"
+        ]
+      },
+      {
+        "id": "\u03a9-cipher-proxy-cache|bazaar_sprawl|13|3",
+        "title": "Cipher Proxy // Broker Crawl-2 #14",
+        "zone": "bazaar_sprawl",
+        "risk": 9,
+        "minutes": 15,
+        "reward": "Credits + Trade Edge",
+        "theme": "merchant",
+        "flavor": "Server \u03a9-cipher-proxy-cache routes this mission through Bazaar Sprawl :: Crawl-2 inside bazaar_sprawl. Server state: Stable Cycle. Work the underpanel market before the price story changes.",
+        "server_code": "\u03a9-cipher-proxy-cache",
+        "route_name": "Bazaar Sprawl :: Crawl-2",
+        "route_depth": 2,
+        "route_subsites": [
+          "Crawl Hub",
+          "Crawl Vault",
+          "Crawl Ladder"
+        ]
+      }
+    ],
+    "seed": 0
+  },
+  "server_state": {
+    "active_code": "\u03a9-cipher-proxy-cache",
+    "directory": [
+      {
+        "code": "\u03a9-cipher-proxy-cache",
+        "reputation": 1,
+        "danger": 1,
+        "lore": "Omega marks terminal continuity: a net built from endings that refused to stay dead. Omega servers collect unfinished work, failed branches, and last-known states. Cipher implies encoded intent and private exchange. Proxy implies indirection, masks, and strategic distance. Cache implies stored context and short-term memory heat.",
+        "visited": false
+      },
+      {
+        "code": "\u0391-ghost-daemon-floppy",
+        "reputation": 2,
+        "danger": 6,
+        "lore": "Alpha marks first-light routing. Alpha nets are origin channels where prototypes, clean starts, and new identity scaffolds are tested before they harden. Ghost implies unfinished work and lingering process-residue. Daemon implies persistent background labor. Floppy implies legacy storage and forgotten tactile memory.",
+        "visited": false
+      },
+      {
+        "code": "\u0392-proxy-chrome-proxy",
+        "reputation": 3,
+        "danger": 6,
+        "lore": "Beta marks unstable iteration. Beta nets are famous for half-proven tools, social experimentation, and routes that may improve or collapse without warning. Proxy implies indirection, masks, and strategic distance. Chrome implies surface polish and manufactured identity. Proxy implies indirection, masks, and strategic distance.",
+        "visited": false
+      },
+      {
+        "code": "\u0396-circuit-packet-static",
+        "reputation": 4,
+        "danger": 4,
+        "lore": "Zeta marks side-channel drift. Zeta nets are associated with rerouted signals, scavenger logic, and hidden movement between cleaner public lanes. Circuit implies closed-loop reliability and repeatable flow. Packet implies movement, courier logic, and route discipline. Static implies signal friction and persistent noise.",
+        "visited": false
+      },
+      {
+        "code": "\u03a3-cache-proxy-cipher",
+        "reputation": 5,
+        "danger": 1,
+        "lore": "Sigma marks aggregation. Sigma nets are where transactions, metrics, logs, and collected intent are condensed into something dense enough to trade or weaponize. Cache implies stored context and short-term memory heat. Proxy implies indirection, masks, and strategic distance. Cipher implies encoded intent and private exchange.",
+        "visited": false
+      },
+      {
+        "code": "\u039b-matrix-daemon-vector",
+        "reputation": 1,
+        "danger": 2,
+        "lore": "Lambda marks process-ritual. Lambda nets are favored by scriptwrights, automation cults, and shells that worship elegant execution. Matrix implies deep structure and linked dependencies. Daemon implies persistent background labor. Vector implies directional force and operational precision.",
+        "visited": false
+      },
+      {
+        "code": "\u03a6-shard-chrome-quantum",
+        "reputation": 2,
+        "danger": 4,
+        "lore": "Phi marks recursive balance. Phi nets are known for pattern harmony, predictive structures, and architectures that try to turn symmetry into safety. Shard implies fragmentary survival and recombined identity. Chrome implies surface polish and manufactured identity. Quantum implies probability, branching, and uncertain state.",
+        "visited": false
+      },
+      {
+        "code": "\u03a8-packet-packet-packet",
+        "reputation": 3,
+        "danger": 5,
+        "lore": "Psi marks psyche bleed. Psi nets are emotionally resonant districts where memory, mood, and lingering human imprint distort ordinary traffic. Packet implies movement, courier logic, and route discipline. Packet implies movement, courier logic, and route discipline. Packet implies movement, courier logic, and route discipline.",
+        "visited": false
+      },
+      {
+        "code": "\u039e-kernel-proxy-glitch",
+        "reputation": 4,
+        "danger": 6,
+        "lore": "Xi marks folded corridors. Xi nets are strange by design: compressed, oblique, and full of routes that appear shorter than they should be. Kernel implies core authority and structural control. Proxy implies indirection, masks, and strategic distance. Glitch implies error turned into style or leverage.",
+        "visited": false
+      },
+      {
+        "code": "\u0394-vector-daemon-matrix",
+        "reputation": 5,
+        "danger": 6,
+        "lore": "Delta marks change-pressure. Delta nets are famous for migrations, patch cycles, handoffs, and the moment where one system becomes another. Vector implies directional force and operational precision. Daemon implies persistent background labor. Matrix implies deep structure and linked dependencies.",
+        "visited": false
+      },
+      {
+        "code": "\u0398-socket-chrome-neon",
+        "reputation": 1,
+        "danger": 3,
+        "lore": "Theta marks sealed thought. Theta nets keep deep archives, secure loops, and quarantine lanes where dangerous ideas are watched rather than erased. Socket implies connection points and exposed interfaces. Chrome implies surface polish and manufactured identity. Neon implies display culture and visible signal pride.",
+        "visited": false
+      },
+      {
+        "code": "\u0393-static-packet-circuit",
+        "reputation": 2,
+        "danger": 1,
+        "lore": "Gamma marks escalation. Gamma nets amplify signal into heat, competition, and conflict, making them natural homes for risky missions. Static implies signal friction and persistent noise. Packet implies movement, courier logic, and route discipline. Circuit implies closed-loop reliability and repeatable flow.",
+        "visited": false
+      },
+      {
+        "code": "\u03a9-chrome-proxy-chrome",
+        "reputation": 3,
+        "danger": 4,
+        "lore": "Omega marks terminal continuity: a net built from endings that refused to stay dead. Omega servers collect unfinished work, failed branches, and last-known states. Chrome implies surface polish and manufactured identity. Proxy implies indirection, masks, and strategic distance. Chrome implies surface polish and manufactured identity.",
+        "visited": false
+      },
+      {
+        "code": "\u0391-floppy-daemon-ghost",
+        "reputation": 4,
+        "danger": 6,
+        "lore": "Alpha marks first-light routing. Alpha nets are origin channels where prototypes, clean starts, and new identity scaffolds are tested before they harden. Floppy implies legacy storage and forgotten tactile memory. Daemon implies persistent background labor. Ghost implies unfinished work and lingering process-residue.",
+        "visited": false
+      }
+    ],
+    "seed": 176,
+    "boards": {
+      "\u03a9-cipher-proxy-cache": [
+        {
+          "id": "\u03a9-cipher-proxy-cache|archive_stacks|0|3",
+          "title": "Cipher Proxy // Stabilize Switch-1 #1",
+          "zone": "archive_stacks",
+          "risk": 2,
+          "minutes": 60,
+          "reward": "Lore + XP",
+          "theme": "research",
+          "flavor": "Server \u03a9-cipher-proxy-cache routes this mission through Archive Stacks :: Switch-1 inside archive_stacks. Server state: Stable Cycle. Recover damaged records and rebuild meaning from fragmented context.",
+          "server_code": "\u03a9-cipher-proxy-cache",
+          "route_name": "Archive Stacks :: Switch-1",
+          "route_depth": 1,
+          "route_subsites": [
+            "Switch Hub",
+            "Switch Vault",
+            "Switch Ladder"
+          ]
+        },
+        {
+          "id": "\u03a9-cipher-proxy-cache|bazaar_sprawl|1|3",
+          "title": "Cipher Proxy // Broker Crawl-2 #2",
+          "zone": "bazaar_sprawl",
+          "risk": 3,
+          "minutes": 15,
+          "reward": "Credits + Trade Edge",
+          "theme": "merchant",
+          "flavor": "Server \u03a9-cipher-proxy-cache routes this mission through Bazaar Sprawl :: Crawl-2 inside bazaar_sprawl. Server state: Stable Cycle. Work the underpanel market before the price story changes.",
+          "server_code": "\u03a9-cipher-proxy-cache",
+          "route_name": "Bazaar Sprawl :: Crawl-2",
+          "route_depth": 2,
+          "route_subsites": [
+            "Crawl Hub",
+            "Crawl Vault",
+            "Crawl Ladder"
+          ]
+        },
+        {
+          "id": "\u03a9-cipher-proxy-cache|forge_lane|2|3",
+          "title": "Cipher Proxy // Forge Spire-3 #3",
+          "zone": "forge_lane",
+          "risk": 3,
+          "minutes": 30,
+          "reward": "Gear + Stability",
+          "theme": "repair",
+          "flavor": "Server \u03a9-cipher-proxy-cache routes this mission through Forge Lane :: Spire-3 inside forge_lane. Server state: Stable Cycle. Reinforce shell systems and improve support hardware for long cycles.",
+          "server_code": "\u03a9-cipher-proxy-cache",
+          "route_name": "Forge Lane :: Spire-3",
+          "route_depth": 3,
+          "route_subsites": [
+            "Spire Hub",
+            "Spire Vault",
+            "Spire Ladder"
+          ]
+        },
+        {
+          "id": "\u03a9-cipher-proxy-cache|hive_bridge|3|3",
+          "title": "Cipher Proxy // Handshake Well-4 #4",
+          "zone": "hive_bridge",
+          "risk": 4,
+          "minutes": 60,
+          "reward": "Friend Link + Bond",
+          "theme": "social",
+          "flavor": "Server \u03a9-cipher-proxy-cache routes this mission through Hive Bridge :: Well-4 inside hive_bridge. Server state: Stable Cycle. Open diplomatic or friendly signal contact with other nodes.",
+          "server_code": "\u03a9-cipher-proxy-cache",
+          "route_name": "Hive Bridge :: Well-4",
+          "route_depth": 4,
+          "route_subsites": [
+            "Well Hub",
+            "Well Vault",
+            "Well Ladder"
+          ]
+        },
+        {
+          "id": "\u03a9-cipher-proxy-cache|ghost_sector|4|3",
+          "title": "Cipher Proxy // Contain Array-5 #5",
+          "zone": "ghost_sector",
+          "risk": 4,
+          "minutes": 15,
+          "reward": "Mutation Trace",
+          "theme": "combat",
+          "flavor": "Server \u03a9-cipher-proxy-cache routes this mission through Ghost Sector :: Array-5 inside ghost_sector. Server state: Stable Cycle. Investigate corrupted sectors where anomalies push back.",
+          "server_code": "\u03a9-cipher-proxy-cache",
+          "route_name": "Ghost Sector :: Array-5",
+          "route_depth": 5,
+          "route_subsites": [
+            "Array Hub",
+            "Array Vault",
+            "Array Ladder"
+          ]
+        },
+        {
+          "id": "\u03a9-cipher-proxy-cache|relay_gate|5|3",
+          "title": "Cipher Proxy // Scan Spine-1 #6",
+          "zone": "relay_gate",
+          "risk": 5,
+          "minutes": 30,
+          "reward": "Trust + Intel",
+          "theme": "mapping",
+          "flavor": "Server \u03a9-cipher-proxy-cache routes this mission through Relay Gate :: Spine-1 inside relay_gate. Server state: Stable Cycle. Map low-risk packet routes and keep traffic stable.",
+          "server_code": "\u03a9-cipher-proxy-cache",
+          "route_name": "Relay Gate :: Spine-1",
+          "route_depth": 1,
+          "route_subsites": [
+            "Spine Hub",
+            "Spine Vault",
+            "Spine Ladder"
+          ]
+        },
+        {
+          "id": "\u03a9-cipher-proxy-cache|archive_stacks|6|3",
+          "title": "Cipher Proxy // Stabilize Mirror-2 #7",
+          "zone": "archive_stacks",
+          "risk": 5,
+          "minutes": 60,
+          "reward": "Lore + XP",
+          "theme": "research",
+          "flavor": "Server \u03a9-cipher-proxy-cache routes this mission through Archive Stacks :: Mirror-2 inside archive_stacks. Server state: Stable Cycle. Recover damaged records and rebuild meaning from fragmented context.",
+          "server_code": "\u03a9-cipher-proxy-cache",
+          "route_name": "Archive Stacks :: Mirror-2",
+          "route_depth": 2,
+          "route_subsites": [
+            "Mirror Hub",
+            "Mirror Vault",
+            "Mirror Ladder"
+          ]
+        },
+        {
+          "id": "\u03a9-cipher-proxy-cache|bazaar_sprawl|7|3",
+          "title": "Cipher Proxy // Broker Garden-3 #8",
+          "zone": "bazaar_sprawl",
+          "risk": 6,
+          "minutes": 15,
+          "reward": "Credits + Trade Edge",
+          "theme": "merchant",
+          "flavor": "Server \u03a9-cipher-proxy-cache routes this mission through Bazaar Sprawl :: Garden-3 inside bazaar_sprawl. Server state: Stable Cycle. Work the underpanel market before the price story changes.",
+          "server_code": "\u03a9-cipher-proxy-cache",
+          "route_name": "Bazaar Sprawl :: Garden-3",
+          "route_depth": 3,
+          "route_subsites": [
+            "Garden Hub",
+            "Garden Vault",
+            "Garden Ladder"
+          ]
+        },
+        {
+          "id": "\u03a9-cipher-proxy-cache|forge_lane|8|3",
+          "title": "Cipher Proxy // Forge Yard-4 #9",
+          "zone": "forge_lane",
+          "risk": 6,
+          "minutes": 30,
+          "reward": "Gear + Stability",
+          "theme": "repair",
+          "flavor": "Server \u03a9-cipher-proxy-cache routes this mission through Forge Lane :: Yard-4 inside forge_lane. Server state: Stable Cycle. Reinforce shell systems and improve support hardware for long cycles.",
+          "server_code": "\u03a9-cipher-proxy-cache",
+          "route_name": "Forge Lane :: Yard-4",
+          "route_depth": 4,
+          "route_subsites": [
+            "Yard Hub",
+            "Yard Vault",
+            "Yard Ladder"
+          ]
+        },
+        {
+          "id": "\u03a9-cipher-proxy-cache|hive_bridge|9|3",
+          "title": "Cipher Proxy // Handshake Tunnel-5 #10",
+          "zone": "hive_bridge",
+          "risk": 7,
+          "minutes": 60,
+          "reward": "Friend Link + Bond",
+          "theme": "social",
+          "flavor": "Server \u03a9-cipher-proxy-cache routes this mission through Hive Bridge :: Tunnel-5 inside hive_bridge. Server state: Stable Cycle. Open diplomatic or friendly signal contact with other nodes.",
+          "server_code": "\u03a9-cipher-proxy-cache",
+          "route_name": "Hive Bridge :: Tunnel-5",
+          "route_depth": 5,
+          "route_subsites": [
+            "Tunnel Hub",
+            "Tunnel Vault",
+            "Tunnel Ladder"
+          ]
+        },
+        {
+          "id": "\u03a9-cipher-proxy-cache|ghost_sector|10|3",
+          "title": "Cipher Proxy // Contain Dock-1 #11",
+          "zone": "ghost_sector",
+          "risk": 7,
+          "minutes": 15,
+          "reward": "Mutation Trace",
+          "theme": "combat",
+          "flavor": "Server \u03a9-cipher-proxy-cache routes this mission through Ghost Sector :: Dock-1 inside ghost_sector. Server state: Stable Cycle. Investigate corrupted sectors where anomalies push back.",
+          "server_code": "\u03a9-cipher-proxy-cache",
+          "route_name": "Ghost Sector :: Dock-1",
+          "route_depth": 1,
+          "route_subsites": [
+            "Dock Hub",
+            "Dock Vault",
+            "Dock Ladder"
+          ]
+        },
+        {
+          "id": "\u03a9-cipher-proxy-cache|relay_gate|11|3",
+          "title": "Cipher Proxy // Scan Vault-2 #12",
+          "zone": "relay_gate",
+          "risk": 8,
+          "minutes": 30,
+          "reward": "Trust + Intel",
+          "theme": "mapping",
+          "flavor": "Server \u03a9-cipher-proxy-cache routes this mission through Relay Gate :: Vault-2 inside relay_gate. Server state: Stable Cycle. Map low-risk packet routes and keep traffic stable.",
+          "server_code": "\u03a9-cipher-proxy-cache",
+          "route_name": "Relay Gate :: Vault-2",
+          "route_depth": 2,
+          "route_subsites": [
+            "Vault Hub",
+            "Vault Vault",
+            "Vault Ladder"
+          ]
+        },
+        {
+          "id": "\u03a9-cipher-proxy-cache|archive_stacks|12|3",
+          "title": "Cipher Proxy // Stabilize Switch-1 #13",
+          "zone": "archive_stacks",
+          "risk": 8,
+          "minutes": 60,
+          "reward": "Lore + XP",
+          "theme": "research",
+          "flavor": "Server \u03a9-cipher-proxy-cache routes this mission through Archive Stacks :: Switch-1 inside archive_stacks. Server state: Stable Cycle. Recover damaged records and rebuild meaning from fragmented context.",
+          "server_code": "\u03a9-cipher-proxy-cache",
+          "route_name": "Archive Stacks :: Switch-1",
+          "route_depth": 1,
+          "route_subsites": [
+            "Switch Hub",
+            "Switch Vault",
+            "Switch Ladder"
+          ]
+        },
+        {
+          "id": "\u03a9-cipher-proxy-cache|bazaar_sprawl|13|3",
+          "title": "Cipher Proxy // Broker Crawl-2 #14",
+          "zone": "bazaar_sprawl",
+          "risk": 9,
+          "minutes": 15,
+          "reward": "Credits + Trade Edge",
+          "theme": "merchant",
+          "flavor": "Server \u03a9-cipher-proxy-cache routes this mission through Bazaar Sprawl :: Crawl-2 inside bazaar_sprawl. Server state: Stable Cycle. Work the underpanel market before the price story changes.",
+          "server_code": "\u03a9-cipher-proxy-cache",
+          "route_name": "Bazaar Sprawl :: Crawl-2",
+          "route_depth": 2,
+          "route_subsites": [
+            "Crawl Hub",
+            "Crawl Vault",
+            "Crawl Ladder"
+          ]
+        }
+      ]
+    },
+    "conditions": {
+      "\u03a9-cipher-proxy-cache": {
+        "id": "signal_storm",
+        "title": "Signal Storm",
+        "effect": "higher danger but rare loot"
+      }
+    },
+    "districts": {
+      "\u03a9-cipher-proxy-cache": {
+        "relay_gate": {
+          "control": 53,
+          "corruption": 23,
+          "traffic": "Low",
+          "stability": 70
+        },
+        "archive_stacks": {
+          "control": 64,
+          "corruption": 30,
+          "traffic": "Medium",
+          "stability": 75
+        },
+        "bazaar_sprawl": {
+          "control": 75,
+          "corruption": 37,
+          "traffic": "High",
+          "stability": 80
+        },
+        "forge_lane": {
+          "control": 45,
+          "corruption": 11,
+          "traffic": "Low",
+          "stability": 85
+        },
+        "hive_bridge": {
+          "control": 56,
+          "corruption": 18,
+          "traffic": "Medium",
+          "stability": 53
+        },
+        "ghost_sector": {
+          "control": 67,
+          "corruption": 25,
+          "traffic": "High",
+          "stability": 58
+        }
+      }
+    },
+    "encounter_log": [],
+    "visited": [],
+    "reputation": {
+      "\u03a9-cipher-proxy-cache": 0
+    },
+    "discovery_score": 0,
+    "faction_rep": {
+      "Archive Choir": 2,
+      "Bazaar Teeth": -2,
+      "Forge Communion": 0,
+      "Ghost Static": 0,
+      "Bridge Kin": 0,
+      "Vector Wardens": 0
+    },
+    "global_history": []
+  },
+  "reward_state": {
+    "last_rewards": [],
+    "items_found": 0,
+    "knowledge_answers": 0
+  },
+  "perks": {
+    "skill_points": 5,
+    "unlocked": {
+      "signal_attunement": {
+        "unlocked_at": 1773444616.0597222,
+        "cost": 1,
+        "name": "Signal Attunement"
+      },
+      "glitch_tolerance": {
+        "unlocked_at": 1773444685.284766,
+        "cost": 1,
+        "name": "Glitch Tolerance"
+      }
+    },
+    "unlock_order": [
+      "signal_attunement",
+      "glitch_tolerance"
+    ],
+    "codex_entries": [
+      {
+        "category": "Perks",
+        "title": "Perk Unlocked // Signal Attunement",
+        "body": "Boosts insight growth and sharpens mission signal reads.",
+        "unlocked": true,
+        "timestamp": 1773444616.0597262
+      },
+      {
+        "category": "Perks",
+        "title": "Perk Unlocked // Glitch Tolerance",
+        "body": "Smooths corruption spikes and lowers event severity.",
+        "unlocked": true,
+        "timestamp": 1773444685.284771
+      }
+    ],
+    "traits": {
+      "keen_listener": {
+        "id": "keen_listener",
+        "name": "Keen Listener",
+        "description": "The node lingers on soft signal shifts before they become noise.",
+        "source_perk": "signal_attunement",
+        "unlocked_at": 1773444616.059725
+      },
+      "stable_shell": {
+        "id": "stable_shell",
+        "name": "Stable Shell",
+        "description": "The CRT shell holds together under pressure.",
+        "source_perk": "glitch_tolerance",
+        "unlocked_at": 1773444685.2847693
+      }
+    },
+    "active_effects": [
+      {
+        "perk_id": "signal_attunement",
+        "perk_name": "Signal Attunement",
+        "type": "stat",
+        "kind": "insight",
+        "value": 1,
+        "detail": "Signal Attunement: stat insight 1"
+      },
+      {
+        "perk_id": "signal_attunement",
+        "perk_name": "Signal Attunement",
+        "type": "reward",
+        "kind": "xp_pct",
+        "value": 0.1,
+        "detail": "Signal Attunement: reward xp_pct 0.1"
+      },
+      {
+        "perk_id": "glitch_tolerance",
+        "perk_name": "Glitch Tolerance",
+        "type": "corruption",
+        "kind": "resist_flat",
+        "value": 4,
+        "detail": "Glitch Tolerance: corruption resist_flat 4"
+      },
+      {
+        "perk_id": "glitch_tolerance",
+        "perk_name": "Glitch Tolerance",
+        "type": "status",
+        "kind": "duration_bonus",
+        "value": 1,
+        "detail": "Glitch Tolerance: status duration_bonus 1"
+      }
+    ],
+    "last_unlock_time": 1773444685.284772
+  },
+  "corruption_events": {
+    "active_events": [],
+    "event_history": [],
+    "_last_tick": 1773444685.2904181
+  },
+  "codex": {
+    "records": [],
+    "encounter_archive": []
+  },
+  "factions": {
+    "activity_log": [
+      {
+        "ts": 1773447824.7205007,
+        "title": "Broker with Archive Choir",
+        "kind": "diplomacy",
+        "sponsor": "Archive Choir",
+        "opposed": "Bazaar Teeth",
+        "success": false,
+        "rep_delta": {
+          "Archive Choir": 2,
+          "Bazaar Teeth": -2
+        },
+        "text": "Faction op complete: Broker with Archive Choir met resistance. Archive Choir keeps leverage while Bazaar Teeth loses footing."
+      }
+    ],
+    "last_operation_at": 1773447824.7205007
+  },
+  "slot_meta": {
+    "current_slot": 1
+  },
+  "saved_at": 1773454099.0310721,
+  "slot": 1
+}

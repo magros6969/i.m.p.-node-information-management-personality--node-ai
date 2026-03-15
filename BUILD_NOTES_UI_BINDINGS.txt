@@ -1,0 +1,1 @@
+UI Bindings Inspector Build\n- Market and Inventory use docked inspector panels\n- Analytics now populates corporation list and inspector\n- Core Library displays details and can activate variants\n- Asset Manager flattens manifest into selectable entries\n

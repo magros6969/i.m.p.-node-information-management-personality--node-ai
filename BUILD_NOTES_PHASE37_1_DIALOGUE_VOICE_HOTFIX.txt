@@ -1,0 +1,19 @@
+IMP-Node Phase 37.1 Dialogue/Voice Connector Hotfix
+
+Fixes:
+- Restores IMPNodeEngine.load_connector_scaffold()
+- Restores IMPNodeEngine.save_connector_scaffold()
+- Restores IMPNodeEngine.simulate_connector_event()
+- Restores missing engine wrappers:
+  archive_current_encounter, reload_asset_manifest, save_current_slot,
+  select_save_slot, reset_selected_slot, rotate_market_watchlist
+
+Root cause:
+Several connector/repository helper methods were emitted outside the IMPNodeEngine
+class body during Phase 37 packaging, so HiveApp startup called methods that were
+not actually bound to the engine class.
+
+Validation:
+- full py_compile pass succeeded for root *.py and systems/*.py
+- isolated import smoke test confirmed the restored methods exist on IMPNodeEngine
+- load_connector_scaffold() returns a valid payload for HiveApp field seeding

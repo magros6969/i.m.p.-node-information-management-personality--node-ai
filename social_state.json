@@ -1,0 +1,50 @@
+{
+  "friend_code": "IMP-IG85SN2J",
+  "friends": [
+    {
+      "code": "IMP-NYX0001",
+      "name": "Nyx",
+      "status": "Active",
+      "core": "Scientist",
+      "variant": "female",
+      "mood": "curious",
+      "link_strength": 0.73,
+      "notes": "Legacy calibration node.",
+      "last_seen": 1773445682.8532856
+    },
+    {
+      "code": "IMP-ECHO88",
+      "name": "Echo",
+      "status": "Idle",
+      "core": "Companion",
+      "variant": "female",
+      "mood": "calm",
+      "link_strength": 0.51,
+      "notes": "Low-noise relay partner."
+    }
+  ],
+  "activity": [
+    "Network shell initialized.",
+    "Privacy updated: share_stats -> on.",
+    "Exported packet imp_packet_20260313_234802.json",
+    "Nyx nudged a familiar-care routine across the hive link."
+  ],
+  "packet_log": [
+    {
+      "kind": "export",
+      "title": "imp_packet_20260313_234802.json",
+      "code": "IMP-IG85SN2J",
+      "timestamp": 1773445682.8471093,
+      "detail": "Exported packet with core=yes, pet=yes, stats=yes."
+    }
+  ],
+  "privacy": {
+    "share_core": true,
+    "share_pet": true,
+    "share_stats": true,
+    "share_notes": true,
+    "allow_mood_sync": true,
+    "auto_accept_packets": true
+  },
+  "last_sync_at": 1773445682.8532968
+}

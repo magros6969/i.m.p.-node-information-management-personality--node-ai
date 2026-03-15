@@ -1,0 +1,1 @@
+Phase 5.3 primary shell and connector scaffold\n- shell focus mode hides/shows workspace tabs\n- shell quick actions include raise companion and connectors\n- settings tab now includes connector draft controls for Discord, stream URL, browser feed, and STT\n- shell status line includes mode and connector summary\n

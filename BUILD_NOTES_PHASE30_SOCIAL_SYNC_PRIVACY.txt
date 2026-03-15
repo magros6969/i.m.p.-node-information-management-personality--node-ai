@@ -1,0 +1,29 @@
+I.M.P-Node Phase 30 Build
+Added:
+- Permissioned social packet import/export flow
+- Social privacy toggles for core, familiar, stats, and mood sync
+- Friend memory enrichment from imported packets
+- Packet activity log and sync summary in snapshot/social UI
+- Social tab buttons for Import Packet and Simulate Echo
+- Engine wrappers for privacy updates and packet import
+
+Core behavior:
+- Exported packets now respect privacy filters
+- Imported packets can refresh or create linked nodes
+- Imported familiar/core/stats data only applies when the sender shared it
+- Passive social echo events now respect the local Allow Mood Sync toggle
+
+Compile:
+python -m py_compile *.py systems/*.py
+
+Run:
+python run_imp_node.py
+
+Recommended smoke test:
+1. Launch the app and open Social
+2. Toggle Share Stats or Allow Mood Sync and confirm the detail panel updates after Refresh
+3. Export a packet
+4. Import a packet from another node JSON file
+5. Confirm a linked node is created or refreshed with permissions shown in the detail panel
+6. Click Simulate Echo and confirm a hive activity line appears
+7. Save, reload, and confirm privacy + packet history persist

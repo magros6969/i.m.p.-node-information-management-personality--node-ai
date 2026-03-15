@@ -1,0 +1,24 @@
+IMP-Node Phase 47 — Semantic Memory + Embeddings Build
+
+What was added
+- systems/semantic_memory.py
+- systems/knowledge_graph.py
+- engine integration for semantic memory refresh and graph rebuild
+- /brain commands:
+  /brain status
+  /brain refresh
+  /brain search <query>
+  /brain explain <name>
+  /brain related <name>
+  /brain graph
+- Intelligence tab buttons:
+  Build Brain
+  Brain Search
+  Related
+
+Notes
+- This build uses a lightweight local hashed-vector embedding system.
+- No external vector database is required.
+- Semantic memory indexes repository metadata plus remembered facts/episodes.
+- The knowledge graph is rebuilt from indexed repository metadata and semantic hits.
+- Enable Automation to let the brain refresh in the background from indexed repos.

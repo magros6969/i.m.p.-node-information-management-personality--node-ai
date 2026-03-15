@@ -1,0 +1,1 @@
+This build disables all hover popup tooltips entirely.\nIf any popup still appears on hover, you are running an older extracted folder.\nUse this exact build folder and verify the window title says 'Tooltipless Inspector Build'.\n

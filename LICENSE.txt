@@ -1,0 +1,9 @@
+Project license placeholder.
+
+Replace this file with your intended license before public release.
+Common choices:
+- MIT
+- Apache-2.0
+- GPL-3.0
+
+If you do not want others to reuse the code freely, do not leave the repository unlicensed.

@@ -1,0 +1,24 @@
+IMP-Node Phase 36.1 Apriel/Kobold Chat Engine Hotfix
+
+Fixes:
+- Restored IMPNodeEngine LLM/chat methods as actual class methods
+- Fixed runtime crash:
+  AttributeError: 'IMPNodeEngine' object has no attribute 'send_chat'
+- Added class wrappers for:
+  _llm_settings
+  _llm_enabled
+  _resolve_llm_profile
+  _refresh_llm_client
+  _apply_apriel_preset
+  _kobold_status_reply
+  _kobold_chat
+  _handle_kobold_command
+  send_chat
+
+Root cause:
+- The Apriel/Kobold integration block was emitted at top level instead of inside IMPNodeEngine.
+- hive_app.py called engine.send_chat(), but send_chat was not bound to the class.
+
+Validation:
+- Full py_compile pass succeeded for *.py and systems/*.py
+- AST validation confirms send_chat and Kobold/Apriel helper methods are now members of IMPNodeEngine

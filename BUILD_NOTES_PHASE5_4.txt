@@ -1,0 +1,1 @@
+Phase 5.4 compact shell connector controls\n- under-face compact launcher buttons added\n- settings now has Discord draft ping, Browser feed stub, and STT arm buttons\n- shell status line now includes connector summary\n

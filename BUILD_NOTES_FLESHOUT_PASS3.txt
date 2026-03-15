@@ -1,0 +1,1 @@
+Fleshout Pass 3\n- Lore tab now uses list + detail inspector\n- Achievements tab now uses list + detail inspector\n- Settings shows connector list + detail inspector\n- Dashboard shows unlocked core count\n- Engine exposes connector/log summary helpers\n

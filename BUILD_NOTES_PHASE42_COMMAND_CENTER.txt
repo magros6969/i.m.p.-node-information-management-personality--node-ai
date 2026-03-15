@@ -1,0 +1,14 @@
+I.M.P-Node Phase 42 — Settings Command Center
+
+This build adds a full button/toggle command center under the Settings tab so the user no longer needs to remember slash commands.
+
+Added:
+- grouped command panels for repository, scan/assimilation, automation/memory, plugins/LLM
+- toggles for autonomous learning, auto ingest, Kobold routing, and reasoning visibility
+- query/target fields for scans, repos, cores, plugins, and memory lookup
+- command catalog textbox
+- command output textbox
+- helper methods that execute the existing engine slash commands from buttons
+
+Primary file changed:
+- hive_app.py

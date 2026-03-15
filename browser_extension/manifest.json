@@ -1,0 +1,39 @@
+{
+  "manifest_version": 3,
+  "name": "I.M.P-Node Bridge",
+  "version": "0.3.0",
+  "description": "Sends active tab metadata, manual pulses, and richer browser context to the local I.M.P-Node bridge for Chrome and Opera GX.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage",
+    "tabs"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1/*",
+    "http://localhost/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "I.M.P-Node Bridge",
+    "default_popup": "popup.html"
+  },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

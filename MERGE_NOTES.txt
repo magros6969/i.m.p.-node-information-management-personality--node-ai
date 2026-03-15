@@ -1,0 +1,110 @@
+I.M.P-Node Phase47 + Phase64 Master Merge
+
+This build uses the real Phase47 codebase as host and merges in donor systems from Phase64.
+
+Added from Phase64:
+- systems/character_manager.py
+- systems/local_character_engine.py
+- systems/chub_connector.py
+- systems/avatar_engine.py
+- systems/memory.py
+- characters/astra_voss.json
+- characters/guardian.json
+
+Also added:
+- connectors scaffolding for Chub + local fallback
+- reply_cleaners.py with <think> stripping helper
+- phase64_donor_reference/ for comparison
+
+Run:
+python run_imp_node.py
+
+Compile:
+python -m py_compile run_imp_node.py hive_app.py imp_node_engine.py systems/*.py
+
+
+Hotfix UI/Repo:
+- removed visible menu/buttons from floating companion window
+- compact companion window remains, but menu buttons are hidden
+- internal in-app companion face mirror removed; only status/speech mirror remains
+- added repository roots/source management scaffolding
+- can browse/add extra repository folders from other drives
+- can set active repo root and track imported repo sources
+
+
+Hotfix Repo Download:
+- added repo download engine
+- can track a repo URL, download it into active repo root, and select which downloaded repo is active
+- default tracked source seeded to:
+  https://huggingface.co/HauhauCS/Qwen3.5-9B-Uncensored-HauhauCS-Aggressive
+- supports extra repo roots from other SSDs / drives
+- download uses git clone first, then huggingface_hub snapshot_download if available
+
+Full Download Fix v3:
+- AST-verified _toggle_tts, _speak_last, _dictate_chat exist on HiveApp
+
+Full Download Fix v4:
+- fixed class indentation break caused by repo download methods
+- restored later HiveApp methods such as _build_settings_tab, _send_chat, _feed_pet into class scope
+
+
+Native GGUF Support:
+- added models/ and repos/ folders
+- native GGUF engine via llama-cpp-python (no KoboldCpp required)
+- scans GGUF files placed in models/
+- can select a GGUF model natively from Intelligence
+- can select a repository folder from repos/
+- tracked/downloading repo sources still supported from Hugging Face and GitHub
+- selected GGUF model is stored in connector settings and can be loaded natively
+
+
+Dialogue Arbiter Stabilization:
+- locked user-facing reply lane to one primary speaker per turn
+- sanitized direct chat replies to remove support persona spill and bracket metadata
+- added direct intent handling for:
+  hello / hello there / hi / hey
+  hi sexy
+  who are you
+  how are you / are you ok
+  softly
+  what time is it
+  best time to talk to you
+- corrected Astra Vals -> Dr. Astra Voss in key dialogue sources
+- keeps side personas available for events, but not in the direct reply lane
+
+
+Astra Lock + Internal Clock:
+- strengthened primary-speaker arbitration so the user-selected personality core wins over drifting observer chatter
+- if Scientist / Oracle / Astra-style core is active, Dr. Astra Voss remains the direct responder
+- Morrow Echo remains secondary unless Revenant is explicitly selected as the active core
+- added internal shell clock response using the local system time
+- supports time queries such as:
+  what time is it
+  /time
+  time
+
+
+NetMap + Repository Save Fix:
+- expanded NetMap word catalog to include hidden, forbidden, rose, garden, poppy, net, model and more
+- stabilized Available Server Nets so the catalog no longer rerolls and shrinks unpredictably
+- enlarged server combination catalog to hundreds of generated combinations
+- stopped NetMap menus from snapping back to the active server every refresh
+- kept hourly danger refresh active while preserving chosen symbol/word selection
+- active server and repository settings continue to save through existing state/connectors files
+
+
+EXE Launcher Ready:
+- added build_exe_launcher.bat for PyInstaller packaging
+- added launch_imp_node.bat for source launch
+- added IMP-Node.spec and runtime hook
+- added EXE build guide and requirements_exe.txt
+
+
+GitHub Ready:
+- added .gitignore
+- added README.md
+- added GitHub changelog
+- added placeholder license file
+- added GitHub Actions Windows build workflow
+- added publish-to-GitHub instructions
+- protected repository from committing local models, downloaded repos, and runtime state

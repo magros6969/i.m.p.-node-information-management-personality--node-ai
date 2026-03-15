@@ -1,0 +1,27 @@
+IMP-Node Phase 36 — Apriel GGUF Compatibility Build
+
+This build adds explicit compatibility helpers for the Hugging Face repository:
+Magic-Decensored/Apriel-1.6-15b-Thinker-Magic_beta-decensored-GGUF
+
+Changes:
+- Apriel profile detection + preset
+- recommended temperature handling (0.6)
+- reasoning marker trimming for [BEGIN FINAL RESPONSE]
+- hidden reasoning by default for Apriel profile
+- new commands:
+  /kobold profile apriel
+  /kobold profile auto
+  /kobold thoughts on
+  /kobold thoughts off
+  /kobold temp 0.6
+
+Recommended usage with KoboldCpp:
+1. Load the Apriel GGUF in KoboldCpp.
+2. Use the model's default chat template.
+3. If chat formatting is odd in Chat Completions mode, start KoboldCpp with a chat completions adapter such as AutoGuess.json.
+4. In I.M.P-Node chat, run:
+   /kobold profile apriel
+   /kobold on
+   /kobold status
+
+This build only targets text chat compatibility through KoboldCpp's OpenAI-compatible endpoint.

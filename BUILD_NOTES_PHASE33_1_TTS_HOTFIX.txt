@@ -1,0 +1,13 @@
+IMP-Node Phase 33.1 Hotfix
+
+Fixes:
+- Resolved startup crash where HiveApp could bind a TTS toggle callback that
+  was missing on some extracted builds, causing:
+  AttributeError: '_tkinter.tkapp' object has no attribute '_toggle_tts'
+
+Changes:
+- Added defensive fallback bindings in HiveApp.__init__
+- Added fallback implementations for _toggle_tts and _speak_last
+
+Run:
+python run_imp_node.py

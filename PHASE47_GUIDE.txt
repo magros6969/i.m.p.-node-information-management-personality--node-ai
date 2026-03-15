@@ -1,0 +1,24 @@
+PHASE 47 QUICK START
+
+1. Launch the app.
+2. Open Intelligence.
+3. Click Enable Automation.
+4. Click Scan GitHub or Scan Hugging Face.
+5. Click Build Brain.
+6. Use Brain Search with a query such as:
+   koboldcpp
+   gguf local inference
+   speech to text python
+7. Use Related to inspect similar repositories/concepts.
+
+Chat commands
+/brain status
+/brain refresh
+/brain search koboldcpp
+/brain explain koboldcpp
+/brain related koboldcpp
+/brain graph
+
+Files created at runtime
+semantic_memory_index.json
+ai_knowledge_graph.json

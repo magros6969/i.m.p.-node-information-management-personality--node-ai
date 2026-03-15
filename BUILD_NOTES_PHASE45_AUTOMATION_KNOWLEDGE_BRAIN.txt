@@ -1,0 +1,20 @@
+IMP-Node Phase 45 - Automation Toggle + Knowledge Brain Dashboard
+
+What changed
+- Added Intelligence-tab automation controls:
+  - Enable/Disable Automation
+  - Refresh Status
+  - Live status labels (last run / next run / watch count)
+- Added engine wrappers:
+  - enable_autonomous_learning()
+  - disable_autonomous_learning()
+  - toggle_autonomous_learning()
+  - get_autonomous_status()
+- Upgraded dashboard payload to include automation metadata.
+- Autonomous learning state payload now includes next_run_seconds.
+
+Run
+python run_imp_node.py
+
+Compile
+python -m py_compile *.py systems/*.py tools/*.py

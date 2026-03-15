@@ -1,0 +1,1 @@
+Fixes missing HiveApp shell helper methods so shell buttons bind correctly.

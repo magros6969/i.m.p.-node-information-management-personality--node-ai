@@ -1,0 +1,1 @@
+Phase 5.2 face and bubble visibility fix\n- companion window now draws a fallback face if CRT avatar fails\n- companion bubble always syncs with shell chat lines\n- speech animation is triggered from the latest imp line\n- companion window opens topmost near the main app\n

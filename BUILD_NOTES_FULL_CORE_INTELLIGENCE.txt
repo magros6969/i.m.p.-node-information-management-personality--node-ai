@@ -1,0 +1,20 @@
+I.M.P-Node Full Core Intelligence Build
+
+This build shifts dialogue from a small fixed fallback pool to a generated multi-core chorus system.
+
+Important design note:
+- It does NOT contain literal 10,000 handwritten lines per core.
+- Instead it uses compositional dialogue patterns, topic probes, mood tails, core identities,
+  argument interjections, ambient banter, and encounter commentary to create a much larger
+  effective response surface while keeping the project maintainable.
+
+Included in this build:
+- multi-core chorus replies
+- unique core identities
+- unlock metrics scaffold
+- ambient conversation
+- random encounters scaffold
+- anti-repeat dialogue memory
+- connector field de-spam
+- expanded item generator
+- save-state persistence for core metrics and encounter state

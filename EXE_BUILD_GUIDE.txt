@@ -1,0 +1,34 @@
+I.M.P-Node EXE Launcher Ready Build
+
+Included:
+- build_exe_launcher.bat
+- launch_imp_node.bat
+- IMP-Node.spec
+- pyinstaller_runtime_hook.py
+- requirements_exe.txt
+
+Build EXE:
+1. Open PowerShell or Command Prompt in this folder.
+2. Run:
+   build_exe_launcher.bat
+
+Output:
+- dist\IMP-Node\IMP-Node.exe
+
+Run from source:
+- launch_imp_node.bat
+
+Notes:
+- Native GGUF support uses llama-cpp-python directly.
+- If llama-cpp-python fails to install on your machine, you can:
+  1. open build_exe_launcher.bat
+  2. remove llama-cpp-python from the pip install line
+  3. build the EXE without native GGUF support first
+- The EXE build includes:
+  assets
+  characters
+  core_dialogue_repository
+  models
+  repos
+  save_slots
+  systems

@@ -1,0 +1,28 @@
+IMP-Node Phase 43 — Intelligence Dashboard Build
+
+This build adds a dedicated Intelligence tab so repository indexing, assimilation,
+memory growth, dialogue evolution, plugin state, and automation health can be
+seen without remembering commands.
+
+Added:
+- Intelligence tab in the main tab view
+- live dashboard cards
+- overview, watch query, memory topic, recent repository, assimilated repository,
+  plugin, and fact panels
+- quick action buttons:
+  * Scan GitHub
+  * Scan Hugging Face
+  * Auto Run Now
+  * Ingest Repository
+  * Ingest Top 3
+  * Add Watch
+  * Evolve Core
+  * Refresh Dashboard
+
+Engine:
+- IMPNodeEngine.get_intelligence_dashboard() helper method for UI-safe summary data
+
+Notes:
+- This build is based on Phase 42 and does not remove the existing Settings
+  command center.
+- The dashboard reads current subsystem state and updates during snapshot renders.

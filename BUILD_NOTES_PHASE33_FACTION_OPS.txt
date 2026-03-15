@@ -1,0 +1,45 @@
+I.M.P-Node Phase 33 Build
+
+Added:
+- Faction operations engine
+- NetMap faction action board with diplomacy / pressure / salvage ops
+- Mission sponsorship metadata:
+  - sponsor
+  - opposed
+  - faction_effects
+  - faction_note
+- Mission completion now updates faction reputation
+- Faction operation execution updates:
+  - credits
+  - district control
+  - district stability/corruption
+  - faction history log
+- Snapshot extensions:
+  - faction_ops
+  - faction_history
+- NetMap UI upgrades:
+  - Diplomacy Op button
+  - Pressure Op button
+  - faction operation summaries in the operations grid
+  - faction alignment details in mission detail view
+- Persistence for faction state and activity history
+
+Compile:
+python -m py_compile *.py systems/*.py
+
+Run:
+python run_imp_node.py
+
+Recommended smoke test:
+1. Launch the app and open NetMap
+2. Confirm the operations grid shows Faction Operations beneath Faction Reputation
+3. Select a mission and verify Sponsor / Opposed data appears in the detail panel
+4. Click Diplomacy Op and confirm credits change and faction reputation updates
+5. Click Pressure Op and confirm district corruption/control shifts
+6. Launch and complete a mission, then verify mission completion adds a faction influence line
+7. Save/reload and confirm faction history persists
+
+Verification:
+- compile pass succeeded
+- engine smoke test succeeded for faction ops + snapshot fields
+- desktop UI was not fully click-tested in a live session here

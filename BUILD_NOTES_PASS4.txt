@@ -1,0 +1,1 @@
+Pass 4: Market portfolio visualization, core library polish, and asset preview workflow.\n- Analytics now includes portfolio pie canvas + holdings box\n- Core Library adds unlocked/locked and variant filters\n- Assets tab includes asset preview and explicit replace workflow\n- Settings panel uses connector summary renderer\n

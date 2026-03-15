@@ -1,0 +1,30 @@
+I.M.P-Node Phase 34 Core Stabilization
+
+Scope
+- Stabilized the Phase 33/33.1 startup path.
+- Removed the malformed emergency TTS hotfix block that broke HiveApp.__init__ indentation.
+- Restored normal chat column initialization order.
+
+Files changed
+- hive_app.py
+- BUILD_NOTES_PHASE34_CORE_STABILIZATION.txt (this file)
+
+Fixes
+1. Removed a top-level callback fallback injection block that had been inserted inside HiveApp.__init__ with invalid indentation.
+2. Preserved the existing class methods:
+   - _toggle_tts()
+   - _speak_last()
+3. Verified project-wide Python compile success.
+
+Verification performed
+- python -m py_compile *.py systems/*.py
+- compile smoke check across all Python files in the package
+
+Known note
+- Live desktop UI interaction was not executed in this environment because CustomTkinter is not installed here.
+- This package specifically addresses the startup failures reported:
+  - AttributeError: _toggle_tts
+  - IndentationError in hive_app.py
+
+Run
+python run_imp_node.py

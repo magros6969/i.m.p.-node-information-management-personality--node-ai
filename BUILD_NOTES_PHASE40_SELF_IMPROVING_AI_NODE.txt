@@ -1,0 +1,33 @@
+I.M.P-Node Phase 40 — Self-Improving AI Node
+
+Included in this build
+- Autonomous learning engine with watch queries and scheduled scans
+- Plugin registry with JSON plugin descriptors in /plugins
+- Cognitive memory system for remembered topics, facts, and past exchanges
+- Dialogue evolution system that can expand core repository intent files
+- Engine chat commands:
+  /auto status
+  /auto on
+  /auto off
+  /auto watch <github|huggingface> <query>
+  /auto run
+
+  /plugins list
+  /plugins enable <name>
+  /plugins disable <name>
+  /plugins run <name>
+  /plugins reload
+
+  /memory status
+  /memory topics
+  /memory facts
+  /memory show <term>
+
+  /dialogue status
+  /dialogue evolve <Core>
+
+Notes
+- This build extends the Phase 38 repository intelligence and dialogue repository systems.
+- Autonomous scans use the documented GitHub and Hugging Face public metadata APIs at runtime on the user's machine.
+- Dialogue evolution appends generated lines into core_dialogue_repository/cores/<Core>/intents/.
+- Plugin files are JSON descriptors; no dynamic code execution is used in this build.

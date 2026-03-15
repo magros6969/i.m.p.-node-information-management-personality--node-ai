@@ -1,0 +1,33 @@
+Phase 40 Quick Start
+
+1. Start the app:
+   python run_imp_node.py
+
+2. Check the new systems:
+   /memory status
+   /plugins list
+   /auto status
+   /dialogue status
+
+3. Scan repo intelligence:
+   /scan github local llm python
+   /scan huggingface gguf reasoning
+   /repos list
+
+4. Evolve the active core using the indexed repos:
+   /dialogue evolve Scientist
+
+5. Turn on autonomous learning:
+   /auto on
+   /auto watch github speech to text python
+   /auto run
+
+6. Inspect memory:
+   /memory topics
+   /memory facts
+
+Repository files created/updated
+- ai_repository_index.json
+- plugin_registry_state.json
+- dialogue_evolution_state.json
+- save_state.json (through the existing save system)

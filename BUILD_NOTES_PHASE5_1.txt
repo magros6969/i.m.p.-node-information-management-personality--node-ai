@@ -1,0 +1,5 @@
+Phase 5.1 Companion Shell Navigation
+- companion window now includes a speech bubble/status area
+- shell quick navigation expanded to all tabs
+- shell status strip shows credits, DP, pet, friends, corruption
+- shell bubble mirrors recent conversation into the companion window

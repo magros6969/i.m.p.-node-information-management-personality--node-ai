@@ -1,0 +1,75 @@
+{
+  "discord": {
+    "enabled": false,
+    "bot_token": "",
+    "application_id": "",
+    "guild_id": "",
+    "status": "Disconnected",
+    "notes": "Slash-command bot scaffold ready for token."
+  },
+  "github": {
+    "enabled": false,
+    "token": "",
+    "org": "",
+    "repo": "",
+    "status": "Disconnected",
+    "notes": "Repository ingest scaffold ready."
+  },
+  "openai": {
+    "enabled": false,
+    "api_key": "",
+    "project": "",
+    "status": "Disconnected",
+    "notes": "Assistant / API scaffold ready."
+  },
+  "browser": {
+    "enabled": false,
+    "extension_id": "",
+    "status": "Disconnected",
+    "notes": "Foreground/browser feed placeholder.",
+    "bridge_host": "127.0.0.1",
+    "bridge_port": 48765,
+    "last_url": "",
+    "last_hostname": ""
+  },
+  "stream": {
+    "enabled": false,
+    "platform": "twitch",
+    "channel_url": "",
+    "status": "Disconnected",
+    "notes": "Use platform APIs, not raw scraping."
+  },
+  "llm": {
+    "enabled": false,
+    "provider": "koboldcpp",
+    "base_url": "http://127.0.0.1:5001",
+    "model": "",
+    "model_profile": "auto",
+    "model_repo": "",
+    "temperature": 0.8,
+    "show_reasoning": false,
+    "api_key": "",
+    "status": "Disconnected",
+    "notes": "KoboldCpp OpenAI-compatible chat endpoint scaffold ready.",
+    "compatibility_notes": "",
+    "last_health": "",
+    "last_model_list": []
+  },
+  "dialogue_repo": {
+    "enabled": true,
+    "path": "core_dialogue_repository",
+    "source_url": "",
+    "status": "Local Repository Ready",
+    "notes": "Editable local dialogue repository for all cores."
+  },
+  "voice": {
+    "tts_enabled": false,
+    "tts_voice": "",
+    "tts_rate": 185,
+    "tts_volume": 1.0,
+    "stt_mode": "off",
+    "stt_model_path": "",
+    "status": "Voice controls available.",
+    "notes": "TTS uses pyttsx3. STT uses Vosk + sounddevice."
+  }
+}

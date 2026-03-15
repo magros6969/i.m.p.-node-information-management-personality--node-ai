@@ -1,0 +1,1 @@
+Next build: social + pets + assets/core polish.\n- Social tab now has friend list and detail inspector\n- RPG tab now has familiar list, detail inspector, scan, and set active\n- Asset manager reload button calls engine binding\n- Dashboard cards show active familiar and linked friend count\n

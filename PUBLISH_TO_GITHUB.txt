@@ -1,0 +1,20 @@
+GitHub publish steps
+
+1. Extract this package
+2. Open PowerShell in the folder
+3. Run:
+   git init
+   git add .
+   git commit -m "Initial GitHub-ready IMP-Node build"
+
+4. Create a new empty GitHub repository
+5. Connect remote:
+   git branch -M main
+   git remote add origin <your-github-repo-url>
+   git push -u origin main
+
+Before pushing:
+- verify LICENSE.txt is replaced with the license you want
+- verify no secrets are inside any config files
+- verify models/ only contains .gitkeep unless you intentionally use Git LFS
+- verify repos/ only contains placeholders or safe small examples

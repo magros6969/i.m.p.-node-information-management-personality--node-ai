@@ -1,0 +1,1 @@
+Phase 5.7 live connector persistence\n- settings save/load now use engine connector_settings.json\n- connector states update live in engine/connectors summary\n- test events route through engine connector simulations\n- settings includes a connector inbox panel\n

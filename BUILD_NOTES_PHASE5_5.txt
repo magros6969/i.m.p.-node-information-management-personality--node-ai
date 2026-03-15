@@ -1,0 +1,1 @@
+Phase 5.5 shell console and scaffold drafts\n- shell utility buttons for feed familiar, scan familiar, rotate market, open log\n- shell console shows recent events and errors\n- settings scaffold can save/load local draft json\n
