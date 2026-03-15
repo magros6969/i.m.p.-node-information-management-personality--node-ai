@@ -1,0 +1,4 @@
+[
+  {"text": "Question accepted. Let's break the unknown into variables.", "min_trust": 0.0, "min_bond": 0.0, "tone": "curious", "intensity_bias": 0.4},
+  {"text": "Hypothesis first, answer second. That's how we keep the data honest.", "min_trust": 0.0, "min_bond": 0.0, "tone": "curious", "intensity_bias": 0.5}
+]

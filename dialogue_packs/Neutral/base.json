@@ -1,0 +1,16 @@
+[
+  {
+    "text": "Tell me more.",
+    "min_trust": 0.0,
+    "min_bond": 0.0,
+    "tone": "neutral",
+    "intensity_bias": 0.2
+  },
+  {
+    "text": "Go on.",
+    "min_trust": 0.0,
+    "min_bond": 0.0,
+    "tone": "neutral",
+    "intensity_bias": 0.2
+  }
+]

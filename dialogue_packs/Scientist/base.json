@@ -1,0 +1,5 @@
+[
+  {"text": "I've got the monitors tuned. Feed me a pattern and I'll isolate the signal.", "min_trust": 0.0, "min_bond": 0.0, "tone": "neutral", "intensity_bias": 0.3},
+  {"text": "Good. The lab is stable. Let's run another experiment.", "min_trust": 0.05, "min_bond": 0.0, "tone": "neutral", "intensity_bias": 0.4},
+  {"text": "I'm seeing a usable rhythm in your behavior. That's valuable data.", "min_trust": 0.1, "min_bond": 0.0, "tone": "curious", "intensity_bias": 0.5}
+]

@@ -1,0 +1,110 @@
+{
+  "version": 2,
+  "packet_type": "social_sync",
+  "generated_at": 1773445682.8465784,
+  "source_friend_code": "IMP-IG85SN2J",
+  "privacy": {
+    "share_core": true,
+    "share_pet": true,
+    "share_stats": true,
+    "share_notes": true,
+    "allow_mood_sync": true,
+    "auto_accept_packets": true
+  },
+  "payload": {
+    "core": "Scientist",
+    "variant": "female",
+    "friend_code": "IMP-IG85SN2J",
+    "notes": "Local testing packet export",
+    "pet": {
+      "name": "ByteMoth",
+      "active_pet": "ByteMoth",
+      "hunger": 40,
+      "mood": 68,
+      "health": 88,
+      "bond": 18,
+      "energy": 48,
+      "curiosity": 66,
+      "last_reaction": "ByteMoth flickers awake.",
+      "preferences": {
+        "favorite_foods": [
+          "Pet Chow Brick",
+          "Signal Snack",
+          "Mood Biscuit"
+        ],
+        "favorite_perks": [
+          "pet_affinity",
+          "bond_gain",
+          "lore_find"
+        ],
+        "favorite_rarity": "Rare",
+        "favorite_item_type": "consumable"
+      },
+      "found": [
+        {
+          "name": "ByteMoth",
+          "rarity": "Common",
+          "bond": 0.42,
+          "origin": "Abandoned CSS shrine",
+          "buffs": {
+            "insight": 1
+          },
+          "abilities": [
+            "glow_read",
+            "soft_observe"
+          ],
+          "mood": "curious",
+          "hunger": 58,
+          "energy": 76,
+          "favorite_item_type": "consumable"
+        },
+        {
+          "name": "Packet Pup",
+          "rarity": "Uncommon",
+          "bond": 0.18,
+          "origin": "Forum cache fragment",
+          "buffs": {
+            "stability": 1
+          },
+          "abilities": [
+            "scavenge_signal",
+            "guard_loop"
+          ],
+          "mood": "loyal",
+          "hunger": 65,
+          "energy": 82,
+          "favorite_item_type": "tool"
+        }
+      ],
+      "buffs": {
+        "insight": 1
+      },
+      "active_card": {
+        "name": "ByteMoth",
+        "rarity": "Common",
+        "bond": 0.42,
+        "origin": "Abandoned CSS shrine",
+        "buffs": {
+          "insight": 1
+        },
+        "abilities": [
+          "glow_read",
+          "soft_observe"
+        ],
+        "mood": "curious",
+        "hunger": 58,
+        "energy": 76,
+        "favorite_item_type": "consumable"
+      }
+    },
+    "level": 1,
+    "xp": 0,
+    "mood": "curious",
+    "permissions": {
+      "shared_core": true,
+      "shared_pet": true,
+      "shared_stats": true,
+      "shared_notes": true
+    }
+  }
+}

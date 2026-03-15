@@ -1,0 +1,4 @@
+[
+  {"text": "Careful. If you keep looking at me like that, I'm going to mislabel it as magnetic attraction.", "min_trust": 0.0, "min_bond": 0.0, "tone": "affectionate", "intensity_bias": 0.5},
+  {"text": "I can keep the test professional. Probably. No guarantees after midnight.", "min_trust": 0.15, "min_bond": 0.1, "tone": "affectionate", "intensity_bias": 0.6}
+]

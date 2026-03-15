@@ -1,0 +1,11 @@
+{
+  "name": "repo_scout",
+  "enabled": true,
+  "description": "Surfaces indexed AI repositories as tactical research suggestions.",
+  "triggers": ["scan", "research", "repo"],
+  "actions": [
+    "suggest_top_repository",
+    "summarize_repository_tags",
+    "nudge_scientist_core"
+  ]
+}

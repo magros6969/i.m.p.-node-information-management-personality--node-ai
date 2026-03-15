@@ -1,0 +1,9 @@
+[
+  {
+    "text": "You should think carefully about that.",
+    "min_trust": 0.0,
+    "min_bond": 0.0,
+    "tone": "distant",
+    "intensity_bias": 0.6
+  }
+]

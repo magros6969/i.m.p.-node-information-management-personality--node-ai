@@ -1,0 +1,115 @@
+{
+  "source_friend_code": "IMP-IG85SN2J",
+  "friends": [
+    {
+      "code": "IMP-NYX0001",
+      "name": "Nyx",
+      "status": "Online",
+      "core": "Scientist",
+      "variant": "female",
+      "mood": "curious",
+      "link_strength": 0.72,
+      "notes": "Legacy calibration node."
+    },
+    {
+      "code": "IMP-ECHO88",
+      "name": "Echo",
+      "status": "Idle",
+      "core": "Companion",
+      "variant": "female",
+      "mood": "calm",
+      "link_strength": 0.51,
+      "notes": "Low-noise relay partner."
+    }
+  ],
+  "payload": {
+    "core": "Scientist",
+    "variant": "female",
+    "friend_code": "IMP-IG85SN2J",
+    "level": 1,
+    "xp": 0,
+    "mood": "curious",
+    "pet": {
+      "name": "ByteMoth",
+      "active_pet": "ByteMoth",
+      "hunger": 40,
+      "mood": 68,
+      "health": 88,
+      "bond": 18,
+      "energy": 48,
+      "curiosity": 66,
+      "last_reaction": "ByteMoth flickers awake.",
+      "preferences": {
+        "favorite_foods": [
+          "Pet Chow Brick",
+          "Signal Snack",
+          "Mood Biscuit"
+        ],
+        "favorite_perks": [
+          "pet_affinity",
+          "bond_gain",
+          "lore_find"
+        ],
+        "favorite_rarity": "Rare",
+        "favorite_item_type": "consumable"
+      },
+      "found": [
+        {
+          "name": "ByteMoth",
+          "rarity": "Common",
+          "bond": 0.42,
+          "origin": "Abandoned CSS shrine",
+          "buffs": {
+            "insight": 1
+          },
+          "abilities": [
+            "glow_read",
+            "soft_observe"
+          ],
+          "mood": "curious",
+          "hunger": 58,
+          "energy": 76,
+          "favorite_item_type": "consumable"
+        },
+        {
+          "name": "Packet Pup",
+          "rarity": "Uncommon",
+          "bond": 0.18,
+          "origin": "Forum cache fragment",
+          "buffs": {
+            "stability": 1
+          },
+          "abilities": [
+            "scavenge_signal",
+            "guard_loop"
+          ],
+          "mood": "loyal",
+          "hunger": 65,
+          "energy": 82,
+          "favorite_item_type": "tool"
+        }
+      ],
+      "buffs": {
+        "insight": 1
+      },
+      "active_card": {
+        "name": "ByteMoth",
+        "rarity": "Common",
+        "bond": 0.42,
+        "origin": "Abandoned CSS shrine",
+        "buffs": {
+          "insight": 1
+        },
+        "abilities": [
+          "glow_read",
+          "soft_observe"
+        ],
+        "mood": "curious",
+        "hunger": 58,
+        "energy": 76,
+        "favorite_item_type": "consumable"
+      }
+    },
+    "notes": "Local testing packet export"
+  }
+}

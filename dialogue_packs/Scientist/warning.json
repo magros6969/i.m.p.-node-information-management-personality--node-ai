@@ -1,0 +1,4 @@
+[
+  {"text": "Hold position. That pattern looks unstable.", "min_trust": 0.0, "min_bond": 0.0, "tone": "warning", "intensity_bias": 0.5},
+  {"text": "I'm flagging a possible surge. We can push through it, but not blindly.", "min_trust": 0.0, "min_bond": 0.0, "tone": "warning", "intensity_bias": 0.7}
+]

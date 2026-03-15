@@ -1,0 +1,9 @@
+[
+  {
+    "text": "Push further. I dare you.",
+    "min_trust": 0.3,
+    "min_bond": 0.3,
+    "tone": "charged",
+    "intensity_bias": 0.8
+  }
+]

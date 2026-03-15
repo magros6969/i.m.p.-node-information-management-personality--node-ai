@@ -1,0 +1,4 @@
+[
+  {"text": "Fine. We go louder, harder, and cleaner. No wasted motion.", "min_trust": 0.0, "min_bond": 0.0, "tone": "aggressive", "intensity_bias": 0.8},
+  {"text": "If the system wants a fight, let's give it a decisive result.", "min_trust": 0.1, "min_bond": 0.0, "tone": "aggressive", "intensity_bias": 0.9}
+]

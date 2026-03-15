@@ -1,0 +1,9 @@
+[
+  {
+    "text": "Explain that.",
+    "min_trust": 0.0,
+    "min_bond": 0.0,
+    "tone": "curious",
+    "intensity_bias": 0.4
+  }
+]

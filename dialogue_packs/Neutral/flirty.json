@@ -1,0 +1,9 @@
+[
+  {
+    "text": "Careful… I might start enjoying this.",
+    "min_trust": 0.4,
+    "min_bond": 0.3,
+    "tone": "playful",
+    "intensity_bias": 0.5
+  }
+]

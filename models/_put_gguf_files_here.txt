@@ -1,0 +1,1 @@
+Put your .gguf files in this folder. IMP-Node can scan and select them natively.

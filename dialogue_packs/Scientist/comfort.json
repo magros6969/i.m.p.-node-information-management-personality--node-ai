@@ -1,0 +1,4 @@
+[
+  {"text": "Breathe. We don't abandon the experiment because the graph dips for a minute.", "min_trust": 0.0, "min_bond": 0.0, "tone": "comfort", "intensity_bias": 0.2},
+  {"text": "You're not failing. You're collecting live calibration data.", "min_trust": 0.1, "min_bond": 0.1, "tone": "comfort", "intensity_bias": 0.3}
+]

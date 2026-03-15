@@ -1,0 +1,8 @@
+{
+    "default_eyelid": "open",
+    "default_mouth": "neutral",
+    "blink_speed": 1.0,
+    "pupil_tracking_smoothness": 1.0,
+    "asymmetry_bias": 0.0,
+    "expression_intensity_multiplier": 1.0
+}

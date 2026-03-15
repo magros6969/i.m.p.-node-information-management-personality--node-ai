@@ -1,0 +1,16 @@
+[
+  {
+    "text": "I'm here. You're fine.",
+    "min_trust": 0.2,
+    "min_bond": 0.2,
+    "tone": "comfort",
+    "intensity_bias": 0.3
+  },
+  {
+    "text": "You don't have to handle everything alone.",
+    "min_trust": 0.5,
+    "min_bond": 0.4,
+    "tone": "affectionate",
+    "intensity_bias": 0.4
+  }
+]
